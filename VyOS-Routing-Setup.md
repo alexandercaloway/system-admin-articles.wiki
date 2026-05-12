@@ -15,12 +15,19 @@ Then I entered:
 It would show something like this:
 
 interfaces {
+
      ethernet {
+
           eth0 {
+
                description 'this is a description'
+
           }
+
      }
+
 }
+
 
 For example, if I want to edit a new interface "eth1" in the ethernet bracket, I would enter "set interfaces ethernet eth1". However I could also take a different branching path if I wanted to set up wifi for example. 
 
