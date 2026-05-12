@@ -26,3 +26,4 @@ Let's say I don't know the syntax for wifi setup. If you have a questions about 
 
 To save these changes, type commit to save temporarily (destroyed on reboot), then save to save permanently (stays after reboot).
 
+
