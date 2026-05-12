@@ -88,3 +88,8 @@ RIP helps routers find the fastest possible route for packets across a network. 
 
 set protocols rip interfaces [OUTBOUND-INTERFACE]
 set protocols rip networks [NETWORKADDRESSTOADVERTISE]
+
+For example, to advertise the DMZ to the LAN:
+
+set protocols rip interfaces eth2
+set protocols rip networks 172.16.50.0/29
