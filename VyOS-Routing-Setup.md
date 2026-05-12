@@ -13,6 +13,7 @@ Then I entered:
 "show interfaces"
 
 It would show something like this:
+
 {
 
 interfaces {
@@ -30,6 +31,7 @@ interfaces {
 }
 
 }
+
 For example, if I want to edit a new interface "eth1" in the ethernet bracket, I would enter "set interfaces ethernet eth1". However I could also take a different branching path if I wanted to set up wifi for example. 
 
 Let's say I don't know the syntax for wifi setup. If you have a questions about possible things I can enter after any given term, I can enter ? after a word to list the possible continuations.
