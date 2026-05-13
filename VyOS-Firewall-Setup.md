@@ -22,3 +22,24 @@ Let's say I don't know the syntax for wifi setup. If you have a questions about 
 
 To save these changes, type commit to save temporarily (destroyed on reboot), then save to save permanently (stays after reboot).
 
+# VyOS Firewall Setup
+
+## Creating Firewall Zones
+
+## Creating Zone-to-Zone Firewalls
+
+## Default Firewall Rules
+
+## All Zone-to-Zone Firewall Rules
+
+### WAN-to-DMZ
+
+### DMZ-to-WAN
+
+### WAN-to-LAN
+
+### LAN-to-WAN
+
+### DMZ-to-LAN
+
+### LAN-to-DMZ
