@@ -10,7 +10,7 @@ Windows Server requires a license. You can register for a version with a free tr
 
 ## Create a Local Admin Account
 
-You will have to assign the default Administrator a password during setup. But when the server is promoted to a domain controller, it may upgrade a
+You will have to assign the default Administrator a password during setup. But when the server is promoted to a domain controller, it will upgrade the local admin you use for installation to a domain admin. I won't be doing that in my case, but you may want to create a specific admin account for this purpose.
 
 New-LocalUser localadmin
 
@@ -20,18 +20,107 @@ Add-LocalGroupMember -Name Administrator -Member localadmin
 
 The way Windows Server works is, a server has to be promoted to a domain controller. I'm not sure why they use the fancy term "promoted," which makes me think it's not just installing domain controller software when you click "promote to domain controller," but something deeper on the Windows operating system level that allows ADDS to function. Windows 11 has roughly 50 million lines of code, and that's fifty million more than we have time to analyze here. Here's how to install the domain controller.
 
-Server Manager > Manage > Add Roles and Features > Next > Role-based or feature-based installation > Select the appropriate server from the pool > Select the Active Directory Domain Services Role (NOTE: a local DNS server is required for Acitve Directory. I highly recommend you install the DNS role alongside AD as it streamlines everything.) > Select Next on Features > ADDS screen > verify compatibility before restarting 
+Server Manager > Manage > Add Roles and Features > Next > Role-based or feature-based installation > Select the appropriate server from the pool > Select the Active Directory Domain Services Role (NOTE: a local DNS server is required for Active Directory. I highly recommend you install the DNS role alongside AD as it streamlines everything.) > Select Next on Features > ADDS screen > verify compatibility before restarting 
+
+The system will need to restart, but first you will have to go through a wizard:
+
+Click the flag with the warning > Promote this server to domain controller > add a new forest (there are no forests, so we need to create one) > choose your super cool (and super hard to change so choose wisely) domain name > enter a Directory Services Restore Mode (DSRM) password > next on DNS delegation > next on NETBIOS name > next on Paths > Review > check prerequisites > installation > restart
+
+While you wait for the restart, let me clarify on some of that: a domain is sort of like a file system to organize everything on your network. A forest is a file system to organize all your domains. As we only need one domain we can create a root forest with no issues.
+
+DSRM is like safe mode in WIndows, but for a domain controller. They make you create a separate password for this, probably in case your DC gets compromised and you need to remove malware or backup critical files on the domain controller. 
+
+And the local DNS server here is the first DNS zone on the network I'm building here, so there is no other local DNS zone to delegate to. 
 
 ## How To Actually Use Active Directory Domain Services
 
+Once you restart, you should see something like this:
+
+<img width="1031" height="864" alt="adds1" src="https://github.com/user-attachments/assets/e42e25b0-83c9-4f7e-adbc-56cec9cc3215" />
+
+In my case, I named my device sandbox.local. This is a domain account, denoted by the syntax [NETBIOS name]\[account username]. We can sign in with the same password.
+
+If you click on Local Server, you can see sandbox.local has appeared. You can also see the ADDS and DNS roles are now present on the left.
+
+<img width="1004" height="498" alt="adds2" src="https://github.com/user-attachments/assets/8ea0cc9c-5edb-421a-a124-0d5e7cc34668" />
+
+Active Directory allows for centralized management of a "domain." In most cases, orgs will put all their devices on a domain to prevent shadow IT. There are three main benefits I've seen with ADDS, however there are more practical ones in production. The three I'll cover here are Network-Based Domain Accounts, Group Policy, Local DNS.
+
+### Network-Based (Not Disk-Based) Domain Accounts
+
+An local account is usually disk-based, meaning it lives on your local computer's storage. A domain account, however, lives on the domain controller and is accessed remotely. This means that if there's an issue with your computer one day, you can still access your account and its file system from another computer. As you could imagine, this can be super helpful and also allows for centralized account management from the domain controller.
+
+Let's add a new user to the domain. Go to: 
+
+Tools > Active Directory Users and Computers > [domain.name] (in my case sandbox.local) > Users folder > right-click > New > User
+
+Enter anything other than your personally identifying information in these fields. Or put in your real name, I don't control you. I clearly put in mine below:
+
+<img width="439" height="381" alt="adds3" src="https://github.com/user-attachments/assets/2cc2f277-2861-4b38-bbf7-ad0bf5c05758" />
+
+Next you can set a temporary password for the user. If you check the box for "User must change password at next login, this can be something you know while allowing the user to make it something they know upon their next login:
+
+<img width="440" height="380" alt="adds4" src="https://github.com/user-attachments/assets/00b33df0-d6b8-4afa-b8c7-0ada43d66cfc" />
+
+Click next to create the user. Now let's add the user to the Domain Admins group. To do this:
+
+Right-click > Add to a group > type Domain Admins in the "enter the object names to select" field:
+
+<img width="465" height="284" alt="adds5" src="https://github.com/user-attachments/assets/a2deadbd-b439-4c9f-bedf-56585d7f7715" />
+
+While we're at it, let's create a group. To do this:
+
+Right-click > New > Group > enter your group name
+
+<img width="441" height="379" alt="adds6" src="https://github.com/user-attachments/assets/8bf0532d-b3b4-4811-9a8c-6796b5d30685" />
+
+We could add the domain user "blizzardsnowlington" to the domain group "superevilhackerclub" the same way we added it to "Domain Admins." If you want to see more on managing group permissions, see my file share article in this wiki.
+
+We should now be able to log out and log back in as blizzardsnowlington with Domain Admin permissions. As you can see, the device automatically logs into the domain now:
+
+<img width="1035" height="660" alt="adds7" src="https://github.com/user-attachments/assets/8d7c6b05-fedd-4346-afb4-6bb1caddf125" />
+
+<img width="1042" height="779" alt="adds8" src="https://github.com/user-attachments/assets/8bd0a216-cc75-44f4-a469-3fd0185da7b9" />
+
 ### Group Policy
 
+Group Policy is a way to centrally manage all the computers on your network. A great example of this is setting a password policy for the organization. As quantum computing grows stronger, long passwords are becoming more vital to increase team for incident response teams. Here's how to create a Group Policy Object (GPO) for a password length requirement:
 
+Tools > Group Policy Management > Forest > Domain > Group Policy Objects > right-click > New
+
+You should see something like this: 
+
+<img width="761" height="534" alt="adds9" src="https://github.com/user-attachments/assets/ce33b7d4-a953-4a12-ae1e-6f0b20100539" />
+
+Name your new GPO, right-click it in the window, and click "Edit". You'll then see something like this: 
+
+<img width="794" height="570" alt="adds10" src="https://github.com/user-attachments/assets/7ce24794-799e-4281-93c4-812b8b5c23af" />
+
+Group Policy is based on keys in the [Windows Registry](https://learn.microsoft.com/en-us/troubleshoot/windows-server/performance/windows-registry-advanced-users). Just as Local Group Policy controls settings on the local computer, Group Policy on a domain controller controls these settings across a domain. Dive into the menu in this order to find the Password Policy object:
+
+Computer Configuration > Policies > Windows Settings > Security Settings > Account Policies > Password Policy
+
+Here, we can set up several settings relating to password policies, including minimum password length, length audits, and complexity requirements. I double-clicked on them to create the config in the image below:
+
+<img width="797" height="569" alt="adds11" src="https://github.com/user-attachments/assets/bd36fd06-5846-459b-b6e0-9e462dc8bfd9" />
+
+(NOTE: I would have set the minimum password length to 16 or even 18 personally but Microsoft caps it at 14 for some lame reason.)
+
+Let's test it. Go to:
+
+Tools > Active Dreictory USers and Comptuers > domain > Users > right-click user > Reset Password
+
+You should see this window below. Select the "User must change password on next logon" checkbox:
+
+<img width="763" height="534" alt="adds12" src="https://github.com/user-attachments/assets/5972448d-d1f0-402c-bcf8-e38db5c43be2" />
+
+Logout, log back in. It'll ask for a new password, and if the password is too small or too simple:
+
+<img width="601" height="528" alt="adds13" src="https://github.com/user-attachments/assets/cfd73e5d-d733-4f72-ad14-d76ddc5bd7a4" />
 
 ### Local DNS
 
-
-### Network-Based (Not Disk-Based) Accounts
+Lets say you need to remote into a device for troubleshooting as an IT technician, but the IP address changes every day due to DHCP. In a multi-day issue, you'd have to ask the user for their IP twice. Sounds frustrating. Local DNS solves issues like this, making centralized management easier by assigning each workstation a hostname. This is the same technology that makes it possible to look up google.com instead of the IP address of one of Google's load balanced servers. Here's how to set up local DNS on Windows Server:
 
 
 
