@@ -20,7 +20,7 @@ Add-LocalGroupMember -Name Administrator -Member localadmin
 
 The way Windows Server works is, a server has to be promoted to a domain controller. I'm not sure why they use the fancy term "promoted," which makes me think it's not just installing domain controller software when you click "promote to domain controller," but something deeper on the Windows operating system level that allows ADDS to function. Windows 11 has roughly 50 million lines of code, and that's fifty million more than we have time to analyze here. Here's how to install the domain controller.
 
-Server Manager > Add Roles and Features > Next > Role-based or feature-based installation > Select the appropriate server from the pool > Select the Active Directory Domain Services Role > Select Next on Features > ADDS screen > verify compatibility before restarting 
+Server Manager > Manage > Add Roles and Features > Next > Role-based or feature-based installation > Select the appropriate server from the pool > Select the Active Directory Domain Services Role (NOTE: a local DNS server is required for Acitve Directory. I highly recommend you install the DNS role alongside AD as it streamlines everything.) > Select Next on Features > ADDS screen > verify compatibility before restarting 
 
 ## How To Actually Use Active Directory Domain Services
 
