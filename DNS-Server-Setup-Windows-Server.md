@@ -1,1 +1,1 @@
-For more information on this, see the "Local DNS Server" section of my Active Directory Domain Services Setup article.
+For more information on this, see the "Local DNS Server" section of this wiki's Active Directory Domain Services Setup article.
