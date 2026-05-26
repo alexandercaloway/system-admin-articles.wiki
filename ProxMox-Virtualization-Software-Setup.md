@@ -29,11 +29,29 @@ Once you've burned it to the USB, restart your system. Spam the BIOS key, which 
 
 ## ProxMox Installation Wizard
 
-(lvm vs zfs)
+Use graphical installation > Agree to EULA > **Double-check your target harddisk** > Time zone > root password and notification email address > network config (Not the config for your virtual network in ProxMox, the network the ProxMox server itself is hosted on. This is the network upstream from the virtual network.) > review and install
+
+You can also choose options on the "Target Harddisk" page for the file system you want to use. By default ProxMox will set up an LVM pool for you, which basically means several disks on the same motherboard will be combined into one storage pool. However, you can also set up ZFS, a file system for Redundant Array of Independent Disks (RAID). The different levels of RAID offer disk striping to increase speed, and disk mirroring for failover (i.e., RAID 1, where if one disk breaks, the second mirrored disk retains all the data. ZFS is essentially software RAID, which in an actual data center would save you big on expensive hardware RAID controllers.
 
 ## Access The ProxMox Graphical Interface
 
-(new admin user, functions of the graphical interface, new disk, upload ISO from laptop)
+When you next boot up the ProxMox server, you should see something like this: 
+
+<img width="458" height="88" alt="proxmox2" src="https://github.com/user-attachments/assets/66a8b424-5e8f-4991-a749-dd20bfa2c4b2" />
+
+This URL is known as a socket, an IP address and TDP/UDP port combo. This socket is for accessing the ProxMox server. 
+
+Sockets allow computers to connect to other computers in the TCP/IP model, using IP addresses at the network layer (layer 3) to identify the network location, and TCP/UDP port numbers at the transport layer (layer 4) to identify which service traffic should be directed to. 
+
+In our case, in a request on the OSI reference model, a client device identifies that the IP address of the server is 192.168.10.158, then identifies that the port number needed to connect to the ProxMox application is 8006. Then it goes up the OSI reference model stack from there.
+
+I could go on about networking all day but that's not what this article is for. Enter the socket on your ProxMox server into your web browser. Login as root and you'll see an interface like this.
+
+<img width="1396" height="635" alt="proxmox3" src="https://github.com/user-attachments/assets/ef8bb70d-556f-4882-9d4c-e11a9ac78844" />
+
+## Uploading ISOs to ProxMox Server
+
+
 
 ## Create New VM
 
