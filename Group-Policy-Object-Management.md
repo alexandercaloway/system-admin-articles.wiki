@@ -1,1 +1,1 @@
-tbd
+For more information about this, see the "Group Policy Objects" section of this wiki's Active Directory Domain Services Setup article.
