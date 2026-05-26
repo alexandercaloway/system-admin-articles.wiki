@@ -74,7 +74,7 @@ Right-click > New > Group > enter your group name
 
 <img width="441" height="379" alt="adds6" src="https://github.com/user-attachments/assets/8bf0532d-b3b4-4811-9a8c-6796b5d30685" />
 
-We could add the domain user "blizzardsnowlington" to the domain group "superevilhackerclub" the same way we added it to "Domain Admins." If you want to see more on managing group permissions, see my file share article in this wiki.
+We could add the domain user "blizzardsnowlington" to the domain group "superevilhackerclub" the same way we added it to "Domain Admins." If you want to see more on managing group permissions, see my File Share Setup on Windows Server article in this wiki.
 
 We should now be able to log out and log back in as blizzardsnowlington with Domain Admin permissions. As you can see, the device automatically logs into the domain now:
 
