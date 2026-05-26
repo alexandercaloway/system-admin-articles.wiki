@@ -108,7 +108,7 @@ Here, we can set up several settings relating to password policies, including mi
 
 Let's test it. Go to:
 
-Tools > Active Dreictory USers and Comptuers > domain > Users > right-click user > Reset Password
+Tools > Active Directory Users and Computers > domain > Users > right-click user > Reset Password
 
 You should see this window below. Select the "User must change password on next logon" checkbox:
 
@@ -126,7 +126,13 @@ Lets say you need to remote into a device for troubleshooting as an IT technicia
 
 ## Enrolling Windows 11 Host in Domain
 
+To enroll a Windows 11 host in a domain:
 
+Settings > Accounts > Access work or school > Connect > Enroll in Active Directory Domain > enter domain > enter user > enter password
+
+NOTE: The operating system needs to be a Pro or higher version of Windows. Windows 11 Home cannot join a domain.
 
 ## Enrolling Linux Host in Domain (and why you would do this)
 
+Linux, by default, does not know how to interact with Active Directory. It takes quite a few dependencies to enroll a Linux box in an AD domain. This Red Hat article goes into pretty solid detail about it if you would like to check it out. I don't have time to dive into it quite yet. 
+https://www.redhat.com/en/blog/linux-active-directory
