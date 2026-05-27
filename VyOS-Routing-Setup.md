@@ -22,9 +22,9 @@ Let's say I don't know the syntax for wifi setup. If you have a questions about 
 
 To save these changes, type commit to save temporarily (destroyed on reboot), then save to save permanently (stays after reboot).
 
-# # VyOS Routing Setup
+# VyOS Routing Setup
 
-## ## Interface Assignments
+## Interface Assignments
 
 VyOS should be installed on a server with several network interface cards (NICs). This usually takes the form of several RJ45 ports on the back of the device, ports used for Ethernet cables. VyOS runs on Linux, so you can enter the following to find the interface names:
 
@@ -48,7 +48,7 @@ set interfaces ethernet eth2 address 172.16.150.2/24
 
 This is the setup for an edge firewall. A secure network will have a demilitarized zone (DMZ) for front-end services (email, web server, bastion host, DNS server for external users, etc) and a local area network (LAN) for internal workstations. The external interface connects the DMZ and LAN to the wide area network (WAN) in most cases also known as the public internet.
 
-## ## Next Hop
+## Next Hop
 
 Traffic that goes to the router does not automatically know where to go. We need to tell it a next hop, or the next router to send traffic to. If you have multiple routers, use the following command:
 
@@ -56,7 +56,7 @@ set protocols static route 0.0.0.0/0 next-hop [NEXT-ROUTER]
 
 0.0.0.0/0 refers to all traffic.
 
-## ## Network Address Translation (NAT) Setup
+## Network Address Translation (NAT) Setup
 
 When routing several hosts, it's beneficial to translate all outbound traffic into a singular public IP address. This process is referred to as NAT. It saves address space across the internet and masks your external firewall interface IP. To set this up in VyOS:
 
@@ -70,7 +70,7 @@ set nat source rule [RULENUMBER] translation address masquerade
 
 The source address should be set to the LAN. The DMZ, despite at times of patching and other updating, should not be able to access the public internet. This is to prevent exfiltration from the web server oremail server, malicious downloads to the bastion host, etc.
 
-## ## Domain Name System (DNS) Forwarding
+## Domain Name System (DNS) Forwarding
 
 If I enter google.com on a LAN workstation, the workstation requires a DNS record to associate the google.com domain name with an IP address. So my computer will check its DNS cache, find it doesn't know google.com, and send out a DNS query over port 53. This query will not know where to go without DNS forwarding set up. To set up DNS forwarding on VyOS:
 
