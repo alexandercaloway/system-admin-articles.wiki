@@ -45,7 +45,18 @@ Next:
 
 Lease time (I prefer a week, so workstations only get new leases once a week) > configuration options now > add router > add DNS server > Next > activate scope now > Finish
 
-Your scope should now be active
+Your scope should now be active! Test it by typing ipconfig /release and ipconfig /renew on a domain-joined machine.
 
 ## Dynamic DNS
 
+There is a core issue with the DNS records on a domain controller, or on any local DNS server, though. What happens when we need to change a DNS record according to a DHCP address change? Do we have to manually update each record? That would suck. Luckily, there is a solution in dynamic DNS records. And more luckily for us, when we set up DHCP alongside DNS on Windows Server, we can streamline this configuration.
+
+Go to:
+
+Tools > DHCP Manager > domain > IPv4 > right-click > Properties > DNS
+
+You will see this window:
+
+<img width="401" height="459" alt="windhcp6" src="https://github.com/user-attachments/assets/c3db48e4-c886-4cef-b993-299c59af0c56" />
+
+Check the box for "Enable DNS dynamic updates according to the settings below". Make sure you select the "Always dynamically update DNS records option." This will make it so when a client requests a DHCP address from the DHCP server, it will also update its DNS record on the local DNS server.
