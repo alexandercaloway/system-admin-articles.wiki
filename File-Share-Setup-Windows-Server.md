@@ -72,5 +72,31 @@ Once you click add, you should see this. We're going to give the group full cont
 
 <img width="928" height="600" alt="winfileshare10" src="https://github.com/user-attachments/assets/3ab90438-2c52-4bd8-8be0-7b3b6318a1d2" />
 
+Apply > Create > The share will be created!
 
+## Managing Access To The Share (Group Management)
+
+We still have to add Trixie to the group because she's a super evil hacker. Let's go into AD and do that. Go to:
+
+Tools > Active Directory Users and Computers > domain > Users
+
+Trixie Fox is present at the bottom:
+
+<img width="761" height="535" alt="winfileshare12" src="https://github.com/user-attachments/assets/718199ea-a11a-48d0-9a73-e723b6f742a2" />
+
+Let's add Trixie to the superevilhackerclub group. Right-click her name and select Add to a group. The window should look familiar:
+
+<img width="461" height="253" alt="winfileshare13" src="https://github.com/user-attachments/assets/bf2fb2cc-f312-475e-a353-6dddc6a0322e" />
+
+Right click Trixie > select Properties > select Member Of. You will see she's in the group now!
+
+<img width="412" height="543" alt="winfileshare14" src="https://github.com/user-attachments/assets/430e8561-37a4-43d8-8791-79f3b7fd0623" />
+
+## Mapping a drive in Windows 11
+
+I have logged into a Windows 11 Enterprise free trial VM that's joined to the domain as Trixie's domain account. Here's how to map the share:
+
+(NOTE: Admin access is important for this so you have full control over File Explorer. Domain Users only have access to their home directory by default, so it may be easier to RDP in as an admin than to use the local user's account. I added Trixie to Domain Admins temporarily here.)
+
+File Explorer >
 
