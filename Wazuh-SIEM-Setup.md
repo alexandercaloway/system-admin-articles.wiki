@@ -61,6 +61,8 @@ Invoke-WebRequest -Uri https://packages.wazuh.com/4.x/windows/wazuh-agent-4.9.2-
 
 NET START WazuhSvc
 
+<img width="1234" height="115" alt="wazuhsiem3" src="https://github.com/user-attachments/assets/149a35b2-c4ee-400a-972b-63e46e3db3ea" />
+
 ### Linux
 
 debian amd64-based:
@@ -71,6 +73,8 @@ sudo systemctl daemon-reload
 sudo systemctl enable wazuh-agent
 sudo systemctl start wazuh-agent
 
+<img width="1233" height="638" alt="wazuhsiem4" src="https://github.com/user-attachments/assets/7b8fdd12-1655-4e9d-9f09-b25cd6541b96" />
+
 rpm amd64-based:
 
 curl -o wazuh-agent-4.9.2-1.x86_64.rpm https://packages.wazuh.com/4.x/yum/wazuh-agent-4.9.2-1.x86_64.rpm && sudo WAZUH_MANAGER='serverip' WAZUH_AGENT_GROUP='default' WAZUH_AGENT_NAME='agenthostname' rpm -ihv wazuh-agent-4.9.2-1.x86_64.rpm
@@ -78,6 +82,8 @@ curl -o wazuh-agent-4.9.2-1.x86_64.rpm https://packages.wazuh.com/4.x/yum/wazuh-
 sudo systemctl daemon-reload
 sudo systemctl enable wazuh-agent
 sudo systemctl start wazuh-agent
+
+<img width="973" height="361" alt="wazuhsiem5" src="https://github.com/user-attachments/assets/42a42400-2867-40a4-8dc1-824614b16bc0" />
 
 ### Mac
 
@@ -92,6 +98,10 @@ Apple Silicon:
 curl -so wazuh-agent.pkg https://packages.wazuh.com/4.x/macos/wazuh-agent-4.9.2-1.arm64.pkg && echo "WAZUH_MANAGER='serverip' && WAZUH_AGENT_GROUP='default' && WAZUH_AGENT_NAME='agenthostname'" > /tmp/wazuh_envs && sudo installer -pkg ./wazuh-agent.pkg -target /
 
 sudo /Library/Ossec/bin/wazuh-control start
+
+Return to the Endpoint screen, and you can see our agents have been added!
+
+<img width="973" height="361" alt="wazuhsiem5" src="https://github.com/user-attachments/assets/291dc8df-db6b-482d-9e4a-b91ae5233fa0" />
 
 ## Logging A Security Event
 
