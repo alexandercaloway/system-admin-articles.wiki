@@ -83,8 +83,6 @@ sudo systemctl daemon-reload
 sudo systemctl enable wazuh-agent
 sudo systemctl start wazuh-agent
 
-<img width="973" height="361" alt="wazuhsiem5" src="https://github.com/user-attachments/assets/42a42400-2867-40a4-8dc1-824614b16bc0" />
-
 ### Mac
 
 Intel:
