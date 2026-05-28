@@ -98,5 +98,12 @@ I have logged into a Windows 11 Enterprise free trial VM that's joined to the do
 
 (NOTE: Admin access is important for this so you have full control over File Explorer. Domain Users only have access to their home directory by default, so it may be easier to RDP in as an admin than to use the local user's account. I added Trixie to Domain Admins temporarily here.)
 
-File Explorer >
+File Explorer > This PC > Right-click > Map network drive
 
+This window will appear:
+
+<img width="611" height="450" alt="winfileshare15" src="https://github.com/user-attachments/assets/77cdcd28-c132-44fd-b23a-e2c5733816a2" />
+
+Remember, the remote path is "\\[domaincontrollerhostname]\[filesharename]". Enter that, and voila!
+
+<img width="785" height="592" alt="winfileshare16" src="https://github.com/user-attachments/assets/bf416089-5c70-4852-8a29-5b137449f8a9" />
