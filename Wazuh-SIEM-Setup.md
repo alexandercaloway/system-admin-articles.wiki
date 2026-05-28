@@ -19,14 +19,74 @@ curl -sO https://packages.wazuh.com/4.9/wazuh-install.sh && sudo bash ./wazuh-in
 
 This installation will take a while. Maybe go get some ice cream while you wait.
 
+Once it finishes, you will need to take note of the super long annoying password. Put it in a password manager or on paper before you forget it.
 
+There's also something interesting you will need to do. Disable updates for the wazuh dashboard with this command:
+
+sed -i "s/^#deb /deb /" /etc/apt/sources.list.d/wazuh.list
+
+You need to disable updates because updating Wazuh with "sudo apt update" unexpectedly can cause compatibility issues with agent configurations. 
+
+Normally in cybersecurity, you update everything all the time because the software developers work tirelessly to patch out all the vulnerabilities in their code. But a SIEM, which monitors the network for attacks, cannot afford to go down. Updates to the SIEM need to be measured and controlled. You need to be able to quickly roll back to a previous configuration (see my article on the Foxclone backup tool), or have the application clustered and update each one at a time (see my Kubernetes article).
 
 ## Accessing the Wazuh Dashboard
 
+Wazuh should be installed on a minimalist Linux distro without a desktop. Therefore, you will need to access the dashboard with a remote workstation. Ideally a management workstation.
+
+(NOTE: The SIEM should be in a downstream network behind a second firewall. User workstations should be in a different security zone (the local area network) than important non-client facing services (the management network). For more on security zones, see my article about VyOS firewalling.)
+
+In my case, I set the Wazuh server to the IP 192.168.122.7. 
+
+<img width="764" height="502" alt="wazuhsiem1" src="https://github.com/user-attachments/assets/7f553ee6-302b-40be-97aa-287904aba7b7" />
+
+So to access the Wazuh server, type 192.168.122.7 into a web browser. You will need to enter admin as the username and the super long annoying password. You should see something like this:
+
+<img width="995" height="697" alt="wazuhsiem2" src="https://github.com/user-attachments/assets/e9709070-0440-4729-97b1-f87bd9ba9cf3" />
+
+(NOTE: Don't ever save your your password "securely" to your browser. If someone gets access to your account then any passwords you save will be stored in your browser cache, unencrypted and not requiring a password. For more information on secure password storage, see my article on KeePassXC, a secure non-cloud-based password manager.
+
 ## Setting Up Wazuh Agents
+
+Wazuh only works with software installed on agents. An "agent" in this case is a computer being monitored by the SIEM. Let's set it up. Go to:
+
+Hamburger menu at top left > Server Management > Endpoint Security > Deploy New Agent
+
+You will have to go through a wizard of sorts to create a script. Here is the installation script for each OS, displayed on this page on the dashboard:
 
 ### Windows
 
+Invoke-WebRequest -Uri https://packages.wazuh.com/4.x/windows/wazuh-agent-4.9.2-1.msi -OutFile $env:tmp\wazuh-agent; msiexec.exe /i $env:tmp\wazuh-agent /q WAZUH_MANAGER='192.168.122.7' WAZUH_AGENT_GROUP='default' WAZUH_AGENT_NAME='ubuntu-sandbox' 
+
+NET START WazuhSvc
+
 ### Linux
 
+debian amd64-based:
+
+wget https://packages.wazuh.com/4.x/apt/pool/main/w/wazuh-agent/wazuh-agent_4.9.2-1_amd64.deb && sudo WAZUH_MANAGER='serverip' WAZUH_AGENT_GROUP='default' WAZUH_AGENT_NAME='agenthostname' dpkg -i ./wazuh-agent_4.9.2-1_amd64.deb
+
+sudo systemctl daemon-reload
+sudo systemctl enable wazuh-agent
+sudo systemctl start wazuh-agent
+
+rpm amd64-based:
+
+curl -o wazuh-agent-4.9.2-1.x86_64.rpm https://packages.wazuh.com/4.x/yum/wazuh-agent-4.9.2-1.x86_64.rpm && sudo WAZUH_MANAGER='serverip' WAZUH_AGENT_GROUP='default' WAZUH_AGENT_NAME='agenthostname' rpm -ihv wazuh-agent-4.9.2-1.x86_64.rpm
+
+sudo systemctl daemon-reload
+sudo systemctl enable wazuh-agent
+sudo systemctl start wazuh-agent
+
 ### Mac
+
+Intel:
+
+curl -so wazuh-agent.pkg https://packages.wazuh.com/4.x/macos/wazuh-agent-4.9.2-1.intel64.pkg && echo "WAZUH_MANAGER='serverip' && WAZUH_AGENT_GROUP='default' && WAZUH_AGENT_NAME='agenthostname'" > /tmp/wazuh_envs && sudo installer -pkg ./wazuh-agent.pkg -target /
+
+sudo /Library/Ossec/bin/wazuh-control start
+
+Apple Silicon:
+
+curl -so wazuh-agent.pkg https://packages.wazuh.com/4.x/macos/wazuh-agent-4.9.2-1.arm64.pkg && echo "WAZUH_MANAGER='serverip' && WAZUH_AGENT_GROUP='default' && WAZUH_AGENT_NAME='agenthostname'" > /tmp/wazuh_envs && sudo installer -pkg ./wazuh-agent.pkg -target /
+
+sudo /Library/Ossec/bin/wazuh-control start
