@@ -51,7 +51,7 @@ Wazuh only works with software installed on agents. An "agent" in this case is a
 
 Hamburger menu at top left > Server Management > Endpoint Security > Deploy New Agent
 
-You will have to go through a wizard of sorts to create a script. Here is the installation script for each OS, displayed on this page on the dashboard:
+You will have to go through a wizard of sorts to create a script. Below are the installation script for each OS, displayed on this page on the dashboard. The gist for each is, install the agent, start it, and enable it to start on system boot.
 
 ### Windows
 
@@ -90,3 +90,6 @@ Apple Silicon:
 curl -so wazuh-agent.pkg https://packages.wazuh.com/4.x/macos/wazuh-agent-4.9.2-1.arm64.pkg && echo "WAZUH_MANAGER='serverip' && WAZUH_AGENT_GROUP='default' && WAZUH_AGENT_NAME='agenthostname'" > /tmp/wazuh_envs && sudo installer -pkg ./wazuh-agent.pkg -target /
 
 sudo /Library/Ossec/bin/wazuh-control start
+
+## Logging A Security Event
+
