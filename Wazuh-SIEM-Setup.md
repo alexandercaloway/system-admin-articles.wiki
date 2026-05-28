@@ -53,6 +53,8 @@ Hamburger menu at top left > Server Management > Endpoint Security > Deploy New 
 
 You will have to go through a wizard of sorts to create a script. Below are the installation script for each OS, displayed on this page on the dashboard. The gist for each is, install the agent, start it, and enable it to start on system boot.
 
+Remote in to each host and copy paste the respective scripts.
+
 ### Windows
 
 Invoke-WebRequest -Uri https://packages.wazuh.com/4.x/windows/wazuh-agent-4.9.2-1.msi -OutFile $env:tmp\wazuh-agent; msiexec.exe /i $env:tmp\wazuh-agent /q WAZUH_MANAGER='192.168.122.7' WAZUH_AGENT_GROUP='default' WAZUH_AGENT_NAME='ubuntu-sandbox' 
