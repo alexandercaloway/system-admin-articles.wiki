@@ -142,7 +142,7 @@ You will see a window like this. As you can see there are a lot more fields avai
 
 <img width="968" height="752" alt="wazuhsiem8-5" src="https://github.com/user-attachments/assets/e9656ffc-b3a9-4660-af3d-b31b77d88544" />
 
-Let's filter for Event ID 4625 in the timeframe of the incident. As you can see, this narrows it down quite a bit. We can find real-time proof that Trixie tried to break into the domain controller. Probably at the whims of the superevilhackerclub, but more investigation is needed for that:
+Let's filter for Event ID 4625 in the timeframe of the incident. As you can see, this narrows it down quite a bit. We can find real-time proof that Trixie tried to break into the domain controller (192.168.122.3) using the blizzardsnowlington domain account.  Probably at the whims of the superevilhackerclub, but more investigation is needed for that:
 
 <img width="968" height="752" alt="wazuhsiem8-6" src="https://github.com/user-attachments/assets/fc099898-d6a0-4d7d-ba85-d0714b878bc5" />
 
