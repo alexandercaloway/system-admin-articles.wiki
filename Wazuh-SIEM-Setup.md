@@ -103,3 +103,4 @@ Return to the Endpoint screen, and you can see our agents have been added!
 
 ## Logging A Security Event
 
+Word on the street is that Trixie is trying to hack into the domain controller. Uh oh.
