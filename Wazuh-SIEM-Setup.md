@@ -145,3 +145,6 @@ You will see a window like this. As you can see there are a lot more fields avai
 Let's filter for Event ID 4625 in the timeframe of the incident. As you can see, this narrows it down quite a bit. We can find real-time proof that Trixie tried to break into the domain controller. Probably at the whims of the superevilhackerclub, but more investigation is needed for that:
 
 <img width="968" height="752" alt="wazuhsiem8-6" src="https://github.com/user-attachments/assets/fc099898-d6a0-4d7d-ba85-d0714b878bc5" />
+
+(NOTE: Windows Server actually turns off Remote SSH Access by default. Rare solid default config by Microsoft. I actually had to go in and change the configuration to make this possible. That's why the Domain Policy Modification technique appeared when looking at the MITRE dashboard.)
+
