@@ -101,7 +101,7 @@ Return to the Endpoint screen, and you can see our agents have been added!
 
 <img width="973" height="361" alt="wazuhsiem5" src="https://github.com/user-attachments/assets/291dc8df-db6b-482d-9e4a-b91ae5233fa0" />
 
-## Logging A Security Event
+## Logging and Investigating A Security Event
 
 Word on the street is that Trixie is trying to hack into the domain controller. Uh oh. Let's investigate.
 
@@ -130,6 +130,18 @@ Here's what it looks like after we condensed the timeframe. As you can see there
 
 <img width="967" height="746" alt="wazuhsiem8-2" src="https://github.com/user-attachments/assets/f3c6c221-915e-41af-9cb2-3d959830a412" />
 
-The Mitre Rule ID T1087
+The Mitre Rule ID T1078 refers to the Valid Accounts technique. Let's filter for it. Go to Events and click "Add filter". rule.mitre.id refers to the field. Fill it out like this:
 
-As well, there is a Domain
+<img width="406" height="201" alt="wazuhsiem8-4" src="https://github.com/user-attachments/assets/78bb88dc-97f1-46e5-946e-faca44414894" />
+
+After filtering to just the MITRE rule id and zooming in on when the incident occurred, we see that there's... not enough information on this dashboard to make a conclusion. The MITRE dashboard only tells you what techniques are happening to what hosts. And there is a lot of false positive data to sift through. Mastering the use of filtering and rule creation to find vital information is key. Let's look in another dashboard. Go to:
+
+Top left hamburger > Explore > Discover
+
+You will see a window like this. As you can see there are a lot more fields available to filter through. Because these hosts are Windows, we can filter using Windows Event IDs. Event IDs are a number attached to Windows logs that detail what the log event actually was. Here's a cheat sheet of the important ones, including 4625: an account failed to log in. 
+
+<img width="968" height="752" alt="wazuhsiem8-5" src="https://github.com/user-attachments/assets/e9656ffc-b3a9-4660-af3d-b31b77d88544" />
+
+Let's filter for Event ID 4625 in the timeframe of the incident. As you can see, this narrows it down quite a bit. We can find real-time proof that Trixie tried to break into the domain controller. Probably at the whims of the superevilhackerclub, but more investigation is needed for that:
+
+<img width="968" height="752" alt="wazuhsiem8-6" src="https://github.com/user-attachments/assets/fc099898-d6a0-4d7d-ba85-d0714b878bc5" />
