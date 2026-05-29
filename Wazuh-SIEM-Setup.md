@@ -148,3 +148,4 @@ Let's filter for Event ID 4625 in the timeframe of the incident. As you can see,
 
 (NOTE: Windows Server actually turns off Remote SSH Access by default. Rare solid default config by Microsoft. I actually had to go in and change the configuration to make this possible. That's why the Domain Policy Modification technique appeared when looking at the MITRE dashboard.)
 
+## To Be Continued (Rule Creation, Dashboard Creation, Report Generation, Alerting, and More!)
