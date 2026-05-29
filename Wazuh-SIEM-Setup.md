@@ -103,4 +103,33 @@ Return to the Endpoint screen, and you can see our agents have been added!
 
 ## Logging A Security Event
 
-Word on the street is that Trixie is trying to hack into the domain controller. Uh oh.
+Word on the street is that Trixie is trying to hack into the domain controller. Uh oh. Let's investigate.
+
+As we can see, I... I mean Trixie tried SSH-ing into the blizzardsnowlington account on the domain controller.
+
+<img width="953" height="498" alt="wazuhsiem7" src="https://github.com/user-attachments/assets/ed5edd94-c2dc-4020-ab8d-1f9bc054b2c8" />
+
+Remember MITRE ATT&CK from the top of the article? Wazuh lets you look at the logs using different frameworks, including MITRE.
+
+Press the hamburger menu at the top left, and open the Threat Intelligence and Security Operations dropdowns. This will show you all the frameworks available in Wazuh 4.9:
+
+<img width="324" height="425" alt="wazuhsiem6" src="https://github.com/user-attachments/assets/be80060b-c45f-45a2-8b7f-066799b510c8" />
+
+Click MITRE. In my case, I see something like this. As you can see there are various graphs to offer different insights on the log data. 
+
+<img width="965" height="749" alt="wazuhsiem8" src="https://github.com/user-attachments/assets/208c684a-c983-43e6-92a9-97bb4edbb16e" />
+
+There's a big spike recently, though. Let's zoom in. Click on the peak of the bar graph and this should pop up:
+
+<img width="302" height="169" alt="wazuhsiem8-1" src="https://github.com/user-attachments/assets/4b3b9494-ffd1-4cad-afef-1202e8bb4a98" />
+
+Here's what it looks like after we condensed the timeframe. As you can see there are many incidents aligned with the "Valid Accounts" technique from the "Initial Access" tactic.
+
+<img width="1248" height="790" alt="wazuhsiem8-3" src="https://github.com/user-attachments/assets/cf264a28-0311-42af-a535-4a1d1b394776" />
+
+
+<img width="967" height="746" alt="wazuhsiem8-2" src="https://github.com/user-attachments/assets/f3c6c221-915e-41af-9cb2-3d959830a412" />
+
+The Mitre Rule ID T1087
+
+As well, there is a Domain
