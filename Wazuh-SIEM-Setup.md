@@ -138,7 +138,7 @@ After filtering to just the MITRE rule id and zooming in on when the incident oc
 
 Top left hamburger > Explore > Discover
 
-You will see a window like this. As you can see there are a lot more fields available to filter through. Because these hosts are Windows, we can filter using Windows Event IDs. Event IDs are a number attached to Windows logs that detail what the log event actually was. Here's a cheat sheet of the important ones, including 4625: an account failed to log in. 
+You will see a window like this. As you can see there are a lot more fields available to filter through. Because these hosts are Windows, we can filter using Windows Event IDs. Event IDs are a number attached to Windows logs that detail what the log event actually was. [Here's a cheat sheet of the important ones,](https://cdn.13cubed.com/downloads/windows_event_log_cheat_sheet.pdf) including 4625: an account failed to log in. 
 
 <img width="968" height="752" alt="wazuhsiem8-5" src="https://github.com/user-attachments/assets/e9656ffc-b3a9-4660-af3d-b31b77d88544" />
 
