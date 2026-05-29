@@ -8,12 +8,14 @@ Lets say you need to remote into a device for troubleshooting as an IT technicia
 
 Click DNS tab > right-click host > DNS Manager > fully qualified domain name > Forward Lookup Zones > domain name. This will show you the following screen:
 
-adds14
+<img width="763" height="535" alt="adds14" src="https://github.com/user-attachments/assets/7e7d8177-2201-44d0-aaea-7bf35ec3ef1e" />
+
 As you can see, a DNS record for the domain controller has already been created, mapping the adds-sandbox hostname to the static IP 192.168.122.3. However, what if we wanted to create a record for another computer? For example, a workstation in the organization?
 
 First, let's check the config on this workstation:
 
-adds15
+<img width="955" height="499" alt="adds15" src="https://github.com/user-attachments/assets/65aa570b-63ad-4693-97c1-295f947b2af6" />
+
 As you can see, we have two DNS servers listed. The primary DNS server is set as the domain controller, AKA our local DNS server. The alternative DNS server is the default gateway, which forwards DNS requests to upstream DNS servers on the internet. We can also glean that our IP is 192.168.122.202 and hostname is win11-sandbox.
 
 (NOTE: the actual hostname of the computer is irrelevant in DNS, as whatever the DNS server says the hostname is is what will be used in live networking.)
@@ -24,10 +26,12 @@ With this information, let's create a record on the domain controller. Go to For
 
 You should see something like this:
 
-adds16
+<img width="347" height="360" alt="adds16" src="https://github.com/user-attachments/assets/64ef133f-a077-4abb-8c58-9fd37de61b39" />
+
 However, this warning will pop up:
 
-adds17
+<img width="391" height="157" alt="adds17" src="https://github.com/user-attachments/assets/652511a2-0cc9-405b-8b08-365fa1340144" />
+
 This is because we haven't created the associated Reverse Lookup Zone for the domain yet. Where a Forward Lookup Zone looks up the IP address for a host name, a Reverse Lookup Zone looks up the hostname for an IP address. To make DNS flow both ways, we need to create this zone:
 
 Reverse Lookup Zones > Action > New Zone > Next > Primary Zone > choose domain option > IPv4 Reverse Lookup Zone > Only allow secure dynamic updates (important for later) > Finish
