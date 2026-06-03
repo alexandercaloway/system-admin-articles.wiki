@@ -32,7 +32,7 @@ A Team Site is a place for collaboration between specific people. For example, a
 
 A Communication Site is more like your typical website. Think of a site where newsletters and updates get posted, and employees in certain departments will need to see certain pages.
 
-### Creating a Team Site
+## Creating a Team Site
 
 Let's start by making a Team Site. When you click Team Site, you'll see a list of templates. Select IT help desk and a template will appear. You can choose to preview the template as seen below:
 
