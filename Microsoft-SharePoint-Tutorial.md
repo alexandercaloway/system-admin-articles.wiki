@@ -36,17 +36,13 @@ A Communication Site is more like your typical website. Think of a site where ne
 
 Let's start by making a Team Site. When you click Team Site, you'll see a list of templates. Select IT help desk and a template will appear. You can choose to preview the template as seen below:
 
-<img width="1141" height="713" alt="sharepoint5" src="https://github.com/user-attachments/assets/cf427314-ce1b-401d-b2e9-307bff605ccc" />
+<img width="1144" height="713" alt="sharepoint6" src="https://github.com/user-attachments/assets/0b1dcf0c-2b15-4d44-9c3f-8c3ff4ad6cee" />
 
 You'll have to name it. Note that the name you choose will appear as a subpage in the URL looking like this:
 
 https://SUBDOMAIN.sharepoint.com/sites/SITENAME
 
 You'll also get to create a group email address. You have to do this because when the page is created, a group with permission to access the site is also created. This is a great automation. In my case, I can seamlessly add any users I want to see the site into the "helpdesk" group. Then, I can assign the group email (helpdesk@knightsofproxmox.onmicrosoft.com) permission to access certain resources (such as tickets in the ticketing system) and every user in the group will have access to said resources.
-
-<img width="1144" height="713" alt="sharepoint6" src="https://github.com/user-attachments/assets/0b1dcf0c-2b15-4d44-9c3f-8c3ff4ad6cee" />
-
-
 
 <img width="1144" height="714" alt="sharepoint7" src="https://github.com/user-attachments/assets/5c07be0a-a9f7-4f7f-8d1d-36dd105d4080" />
 
