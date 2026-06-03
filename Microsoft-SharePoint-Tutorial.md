@@ -130,13 +130,42 @@ You will see the following page. As you can see, I mistakenly deleted the ticket
 
 <img width="942" height="315" alt="sharepoint8-14" src="https://github.com/user-attachments/assets/0cc0574a-aa99-4dba-93f1-ea32feb3e804" />
 
-### Creating a Communication Site
+## Creating a Communication Site
+
+An IT ticketing system is a great example of a Team Site, where all users need interactivity with the site. However, some sites require much less interactivity, with only a small number of users editing the site and everyone else simply viewing it.
+
+Let's create a Communication Site using a blank template. As you can see I'm very creative, so I literally gave it the name "blank".
 
 <img width="1271" height="793" alt="sharepoint11" src="https://github.com/user-attachments/assets/350c482a-e9f2-4736-8981-eefa1efceddf" />
+
+### Creating a News Post
+
+I want to create a News Post and send it out. I'll click Create > News Post > select Topic Overview template > Use this template. Then a WordPress-like editor like seen below will appear. This is basically a content management system (CMS) for your sites on SharePoint.
+
 <img width="1272" height="792" alt="sharepoint12" src="https://github.com/user-attachments/assets/22d66d25-4021-4728-a880-1ad6afad96ad" />
+
+I'm proud of this extremely simple and low effort example. Let's ship it out. Click Publish news at the top right, and you'll be able to select who to email it out to. As you can see, I sent it to the helpdesk group and CC'd Trixie because she isn't in the group.
+
 <img width="827" height="778" alt="sharepoint13" src="https://github.com/user-attachments/assets/851cdd46-9340-4681-a962-c7a739661d57" />
-<img width="250" height="279" alt="sharepoint14" src="https://github.com/user-attachments/assets/b96ed9ea-90a2-4e65-8ed5-b62fc86f0359" />
+
+### Controlling Site Permissions
+
+Only certain people should be able to see this website with nothing on it. Let's control the permissions for the site "blank". Click the "Site access" button at the top right. You'll see this menu where you can control permissions for users and groups. The user Blizzard Snowlington and the members of the helpdesk group have full control of the "blank" site.
+
 <img width="341" height="395" alt="sharepoint15" src="https://github.com/user-attachments/assets/e94aa3aa-e9a4-4aa6-b7ba-7a206686453f" />
+
+Let's add Trixie and give her read permissions. Pretty self-explanatory:
+
 <img width="340" height="354" alt="sharepoint16" src="https://github.com/user-attachments/assets/10707f88-9243-49f8-a1f9-f041e09c46a6" />
+
+### Editing Sites
+
+This website is so empty it's starting to scare me a little bit. Let's change that.
+
+Like WordPress, the site is divided into sections. If you click the + icon, you can add elements to any given section. Or you can drag and drop stock images from the toolbox on the right. You can also enable or disable comments on the bottom of the page.
+
 <img width="1248" height="694" alt="sharepoint17" src="https://github.com/user-attachments/assets/b40f2ccd-bb25-46cd-8cde-3ac7edf5a875" />
+
+Hit Publish changes, and you'll see the changes are now live.
+
 <img width="1224" height="832" alt="sharepoint18" src="https://github.com/user-attachments/assets/e1abf9d6-41e5-4488-9e8e-dcb325004fbb" />
