@@ -6,7 +6,7 @@ Microsoft SharePoint is a way to simplify web design and web server management a
 
 Let's jump into it with some practical examples!
 
-## Creating Pages in SharePoint
+## Creating Sites in SharePoint
 
 To access SharePoint, go to the Admin Portal at admin.microsoft.com and click the waffle icon at the top left. You will see the following, click SharePoint.
 
@@ -20,14 +20,54 @@ This page is boring. I want to create something new. Click Create and this will 
 
 <img width="368" height="649" alt="sharepoint3" src="https://github.com/user-attachments/assets/e6ff59c5-b11c-4d1e-ad22-665018deaa29" />
 
-I tried creating a News Update and a new Page, however I was told I didn't have the appropriate permissions. I found this is because I hadn't created a site of my own, and I'm not permitted to edit the SharePoint admin console. So we need to create a Site first. Click "Site":
+I tried creating a News Post and a new Page, however I was told I didn't have the appropriate permissions. I found this is because I hadn't created a site of my own, and I'm not permitted to edit the SharePoint admin console. So I need to create a Site first. 
+
+Click "Site" and you'll see these two options. 
+
+A Team Site is a place for collaboration between specific people. For example, a helpdesk ticketing system where certain users need to have different permissions.
+
+A Communication Site is more like your typical website. Think of a site where newsletters and updates get posted, and employees in certain departments will need to see certain pages.
 
 <img width="320" height="310" alt="sharepoint4" src="https://github.com/user-attachments/assets/7b171946-aadb-4a43-a4e4-11eb29d02a41" />
+
+### Creating a Team Site
+
+Let's start by making a Team Site. When you click Team Site, you'll see a list of templates. Select IT help desk and a template will appear. You can choose to preview the template as seen below:
+
 <img width="1141" height="713" alt="sharepoint5" src="https://github.com/user-attachments/assets/cf427314-ce1b-401d-b2e9-307bff605ccc" />
+
+You'll have to name it. Note that the name you choose will appear as a subpage in the URL looking like this:
+
+https://SUBDOMAIN.sharepoint.com/sites/SITENAME
+
+You'll also get to create a group email address. You have to do this because when the page is created, a group with permission to access the site is also created. This is a great automation. In my case, I can seamlessly add any users I want to see the site into the "helpdesk" group. Then, I can assign the group email (helpdesk@knightsofproxmox.onmicrosoft.com) permission to access certain resources (such as tickets in the ticketing system) and every user in the group will have access to said resources.
+
 <img width="1144" height="713" alt="sharepoint6" src="https://github.com/user-attachments/assets/0b1dcf0c-2b15-4d44-9c3f-8c3ff4ad6cee" />
+
+On the next page, you'll get to choose privacy settings for the new site. Because this is a ticketing system, I want more granular control of permissions, so I'm going to choose Private.
+
 <img width="1144" height="714" alt="sharepoint7" src="https://github.com/user-attachments/assets/5c07be0a-a9f7-4f7f-8d1d-36dd105d4080" />
+
+Finish the wizard and go to My Sites. You'll see the site now appears!
+
 <img width="507" height="140" alt="sharepoint8" src="https://github.com/user-attachments/assets/ffa0e367-5bde-4552-bd51-e919f027940e" />
+
+Now, we can open the ticketing system and see what's to do:
+
 <img width="367" height="361" alt="sharepoint9" src="https://github.com/user-attachments/assets/ddf8a903-fcba-4126-9e1d-7b054219dc39" />
+
+Wait, there's an ice cream truck outside?! We need to inform everyone immediately!! 
+
+## Creating a Microsoft 365 Group
+
+<img width="1270" height="787" alt="sharepoint8-1" src="https://github.com/user-attachments/assets/63a6d445-dc5d-48b2-99d0-87e804a34144" />
+<img width="1273" height="787" alt="sharepoint8-2" src="https://github.com/user-attachments/assets/75087075-ca0e-47c3-8d6c-0fca8ef70c9e" />
+<img width="590" height="541" alt="sharepoint8-3" src="https://github.com/user-attachments/assets/9758e5ad-d071-4391-9589-6ae2ae1e5dbc" />
+<img width="592" height="479" alt="sharepoint8-4" src="https://github.com/user-attachments/assets/216b9589-947e-4956-b39b-7262567bf21d" />
+<img width="1147" height="664" alt="sharepoint8-5" src="https://github.com/user-attachments/assets/9c7ad907-f9a4-4668-bbeb-b049de7ca5af" />
+
+
+We need a group membership so we can assign everyone to the ticket at once.
 <img width="1272" height="593" alt="sharepoint10" src="https://github.com/user-attachments/assets/260d0535-c26e-4709-b3c6-836ab2d455e0" />
 <img width="1271" height="793" alt="sharepoint11" src="https://github.com/user-attachments/assets/350c482a-e9f2-4736-8981-eefa1efceddf" />
 <img width="1272" height="792" alt="sharepoint12" src="https://github.com/user-attachments/assets/22d66d25-4021-4728-a880-1ad6afad96ad" />
