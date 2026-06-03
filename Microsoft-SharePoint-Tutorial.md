@@ -16,7 +16,12 @@ Upon clicking that, you'll be redirected to the SharePoint page. If you look at 
 
 <img width="1277" height="833" alt="sharepoint2" src="https://github.com/user-attachments/assets/12cae6ec-af1e-45a2-8b08-0e2a25b302c2" />
 
+This page is boring. I want to create something new. Click Create and this will pop up:
+
 <img width="368" height="649" alt="sharepoint3" src="https://github.com/user-attachments/assets/e6ff59c5-b11c-4d1e-ad22-665018deaa29" />
+
+I tried creating a News Update and a new Page, however I was told I didn't have the appropriate permissions. I found this is because I hadn't created a site of my own, and I'm not permitted to edit the SharePoint admin console. So we need to create a Site first. Click "Create new site":
+
 <img width="320" height="310" alt="sharepoint4" src="https://github.com/user-attachments/assets/7b171946-aadb-4a43-a4e4-11eb29d02a41" />
 <img width="1141" height="713" alt="sharepoint5" src="https://github.com/user-attachments/assets/cf427314-ce1b-401d-b2e9-307bff605ccc" />
 <img width="1144" height="713" alt="sharepoint6" src="https://github.com/user-attachments/assets/0b1dcf0c-2b15-4d44-9c3f-8c3ff4ad6cee" />
