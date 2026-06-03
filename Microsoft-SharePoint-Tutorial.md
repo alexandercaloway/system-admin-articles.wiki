@@ -1,4 +1,19 @@
+# Microsoft SharePoint Tutorial
+
+In large organizations, employees often need to access company resources from a centralized hub. This is often known as a company portal, and, unless something is terribly wrong, it's hosted on the company's internal network separate from the publicly accessible website.
+
+Microsoft SharePoint is a way to simplify web design and web server management and maybe even automate repetitive tasks like making monthly newsletters.
+
+Let's jump into it with some practical examples!
+
+## Creating Pages in SharePoint
+
+To access SharePoint, go to the Admin Portal at admin.microsoft.com and click the waffle icon at the top left. You will see the following, click SharePoint.
+
 <img width="1279" height="834" alt="sharepoint1" src="https://github.com/user-attachments/assets/2d4d1aca-9e9d-4cbe-b247-5514473e1c2c" />
+
+Upon clicking that, you'll be redirected to the SharePoint page. If you look at the domain name of the site, you can see what's going on. The organizational name "Knights of ProxMox" has been turned into a subdomain of Microsoft's sharepoint.com. This means essentially, when you use SharePoint, you are renting this subdomain of sharepoint.com. Pretty cool.
+
 <img width="1277" height="833" alt="sharepoint2" src="https://github.com/user-attachments/assets/12cae6ec-af1e-45a2-8b08-0e2a25b302c2" />
 
 <img width="368" height="649" alt="sharepoint3" src="https://github.com/user-attachments/assets/e6ff59c5-b11c-4d1e-ad22-665018deaa29" />
