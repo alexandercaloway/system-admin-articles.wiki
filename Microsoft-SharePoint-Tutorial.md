@@ -66,9 +66,9 @@ We need a group membership so we can assign everyone to the ticket at once. In t
 
 Microsoft 365 Group: A basic group for collaboration across Microsoft 365 services
 
-Microsoft Teams Group: A higher-level group with higher-level functionality in Microsoft Teams (see my Teams tutorial for more information)
+Microsoft Teams Group: A higher-level group with higher-level functionality in Microsoft Teams (see [my Teams tutorial](https://github.com/blizzardsnowlington/trixie.local-virtual-network-documentation/wiki/Microsoft-Teams-Tutorial) for more information)
 
-Distribution list: A list for distributing emails to certain users and groups. (See my Outlook and Exchange tutorial for more information)
+Distribution list: A list for distributing emails to certain users and groups. (See [my Outlook and Exchange tutorial](https://github.com/blizzardsnowlington/trixie.local-virtual-network-documentation/wiki/Microsoft-Outlook-&-Exchange-Tutorial) for more information)
 
 Security Group: A group used for managing access to resources, such as a SharePoint site. (For example, there is a "tech team" security group that I made. =I was unable to assign the "tech team" role to the ticket because that is within the SharePoint application, so it requires a Microsoft 365 Group for permission management. For managing access to the site itself, you could use the "tech team" security group.)
 
@@ -88,7 +88,7 @@ Next I add everyone to the tech team role. Trixie isn't technically on tech team
 
 <img width="592" height="479" alt="sharepoint8-4" src="https://github.com/user-attachments/assets/216b9589-947e-4956-b39b-7262567bf21d" />
 
-Last, you'll have to set up a group email address for emailing the group. You can control the privacy level. A Public group will be joinable even when the leader doesn't approve it. I only want my clique of friends to know of the ice cream outside so I'm going to make the group private. I also created a Microsoft Team for this group, which we'll dive into more in the Teams tutorial.
+Last, you'll have to set up a group email address for emailing the group. You can control the privacy level. A Public group will be joinable even when the leader doesn't approve it. I only want my clique of friends to know of the ice cream outside so I'm going to make the group private. I also created a Microsoft Team for this group, which we'll dive into more in [the Teams tutorial.](https://github.com/blizzardsnowlington/trixie.local-virtual-network-documentation/wiki/Microsoft-Teams-Tutorial)
 
 <img width="1147" height="664" alt="sharepoint8-5" src="https://github.com/user-attachments/assets/9c7ad907-f9a4-4668-bbeb-b049de7ca5af" />
 
@@ -126,7 +126,7 @@ Go to My Sites > site where you deleted the file > Recycle Bin.
 
 <img width="1274" height="789" alt="sharepoint8-13" src="https://github.com/user-attachments/assets/1b49037f-e9a5-4879-8490-031a53b06298" />
 
-You will see the following page. As you can see, I mistakenly deleted the ticket for the Teams tutorial, which is still in progress! To restore it, select it and click Restore:
+You will see the following page. As you can see, I mistakenly deleted the ticket for [the Teams tutorial](https://github.com/blizzardsnowlington/trixie.local-virtual-network-documentation/wiki/Microsoft-Teams-Tutorial), which is still in progress! To restore it, select it and click Restore:
 
 <img width="942" height="315" alt="sharepoint8-14" src="https://github.com/user-attachments/assets/0cc0574a-aa99-4dba-93f1-ea32feb3e804" />
 
