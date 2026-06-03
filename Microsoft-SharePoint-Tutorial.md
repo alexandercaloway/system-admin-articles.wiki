@@ -100,6 +100,11 @@ Scroll down to Admin Centers > click SharePoint.
 
 <img width="279" height="787" alt="sharepoint8-7" src="https://github.com/user-attachments/assets/bb697357-8318-4aeb-879c-4fb618f7ac61" />
 
+In the SharePoint admin center, go to Sites > Active Sites. In the screenshot below you can see the helpdesk website. Clicking on it will bring up a window that lets me adjust the settings. Navigating:
+
+<img width="935" height="738" alt="sharepoint 8-10" src="https://github.com/user-attachments/assets/e9513bb0-0419-4cfd-8821-bb46b5a069f2" />
+
+
 <img width="1271" height="790" alt="sharepoint8-8" src="https://github.com/user-attachments/assets/a749f35a-ba33-4ab6-bb48-9154147572ec" />
 
 I believe this is because the helpdesk site is only allowing me to add individual users, and only recognizing individual users and the helpdesk group.
