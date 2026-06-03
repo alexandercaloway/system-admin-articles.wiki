@@ -100,21 +100,38 @@ Scroll down to Admin Centers > click SharePoint.
 
 <img width="279" height="787" alt="sharepoint8-7" src="https://github.com/user-attachments/assets/bb697357-8318-4aeb-879c-4fb618f7ac61" />
 
-In the SharePoint admin center, go to Sites > Active Sites. In the screenshot below you can see the helpdesk website. Clicking on it will bring up a window that lets me adjust the settings. Navigating:
-
-<img width="935" height="738" alt="sharepoint 8-10" src="https://github.com/user-attachments/assets/e9513bb0-0419-4cfd-8821-bb46b5a069f2" />
-
+In the SharePoint admin center, go to Sites > Active Sites. In the screenshot below you can see the helpdesk website. 
 
 <img width="1271" height="790" alt="sharepoint8-8" src="https://github.com/user-attachments/assets/a749f35a-ba33-4ab6-bb48-9154147572ec" />
 
-I believe this is because the helpdesk site is only allowing me to add individual users, and only recognizing individual users and the helpdesk group.
+Clicking on it will bring up a window that lets me adjust the settings. Navigating to the Settings tab shows this screen:
+
+<img width="935" height="738" alt="sharepoint 8-10" src="https://github.com/user-attachments/assets/e9513bb0-0419-4cfd-8821-bb46b5a069f2" />
+
+I selected the most permissive option, "Anyone," and retried sharing the ticket. However, it still did not even recognize the tech team group with these settings. I believe this is because the helpdesk site is only allowing me to add individual users, and only recognizing individual users and the helpdesk group.
 
 There is another way to share the ice cream, though. If we select the ticket and select Share, we can enter the group and share it as a file. When we do this at the file sharing level and not the helpdesk application level, the group appears and is recognized, even though I changed the file sharing settings.
 
 <img width="1269" height="790" alt="sharepoint8-11" src="https://github.com/user-attachments/assets/48751e77-e2be-4e9a-b2a1-915bf8d9e8e1" />
+
+Now we can send that out and tell the Knights to go get some ice cream!
+
 <img width="477" height="287" alt="sharepoint8-12" src="https://github.com/user-attachments/assets/2432b94b-3bde-4859-b36d-85da60e2748a" />
 
+## Retrieving Items From The Recycle Bin
+
+I think I accidentally deleted a ticket that wasn't complete yet. Oops. How do I get it back? Well SharePoint allows you to retrieve files deleted from the site using the Recycle Bin. 
+
+Go to My Sites > site where you deleted the file > Recycle Bin.
+
+<img width="1274" height="789" alt="sharepoint8-13" src="https://github.com/user-attachments/assets/1b49037f-e9a5-4879-8490-031a53b06298" />
+
+You will see the following page. As you can see, I mistakenly deleted the ticket for the Teams tutorial, which is still in progress! To restore it, select it and click Restore:
+
+<img width="942" height="315" alt="sharepoint8-14" src="https://github.com/user-attachments/assets/0cc0574a-aa99-4dba-93f1-ea32feb3e804" />
+
 ### Creating a Communication Site
+
 <img width="1271" height="793" alt="sharepoint11" src="https://github.com/user-attachments/assets/350c482a-e9f2-4736-8981-eefa1efceddf" />
 <img width="1272" height="792" alt="sharepoint12" src="https://github.com/user-attachments/assets/22d66d25-4021-4728-a880-1ad6afad96ad" />
 <img width="827" height="778" alt="sharepoint13" src="https://github.com/user-attachments/assets/851cdd46-9340-4681-a962-c7a739661d57" />
