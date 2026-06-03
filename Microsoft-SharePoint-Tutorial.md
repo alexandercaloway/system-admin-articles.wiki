@@ -20,7 +20,7 @@ This page is boring. I want to create something new. Click Create and this will 
 
 <img width="368" height="649" alt="sharepoint3" src="https://github.com/user-attachments/assets/e6ff59c5-b11c-4d1e-ad22-665018deaa29" />
 
-I tried creating a News Update and a new Page, however I was told I didn't have the appropriate permissions. I found this is because I hadn't created a site of my own, and I'm not permitted to edit the SharePoint admin console. So we need to create a Site first. Click "Create new site":
+I tried creating a News Update and a new Page, however I was told I didn't have the appropriate permissions. I found this is because I hadn't created a site of my own, and I'm not permitted to edit the SharePoint admin console. So we need to create a Site first. Click "Site":
 
 <img width="320" height="310" alt="sharepoint4" src="https://github.com/user-attachments/assets/7b171946-aadb-4a43-a4e4-11eb29d02a41" />
 <img width="1141" height="713" alt="sharepoint5" src="https://github.com/user-attachments/assets/cf427314-ce1b-401d-b2e9-307bff605ccc" />
