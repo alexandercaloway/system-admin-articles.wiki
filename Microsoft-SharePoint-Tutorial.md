@@ -92,6 +92,22 @@ Last, you'll have to set up a group email address for emailing the group. You ca
 
 <img width="1147" height="664" alt="sharepoint8-5" src="https://github.com/user-attachments/assets/9c7ad907-f9a4-4668-bbeb-b049de7ca5af" />
 
+Now we can return to the ticketing system. However, when you try to add the tech team group, you are still met with this error. To respond to this error, we need to return to the admin center and change the permissions.
+
+<img width="663" height="134" alt="sharepoint8-6" src="https://github.com/user-attachments/assets/be8eb77d-ca95-450e-9b56-3fbd9caf3197" />
+
+Scroll down to Admin Centers > click SharePoint.
+
+<img width="279" height="787" alt="sharepoint8-7" src="https://github.com/user-attachments/assets/bb697357-8318-4aeb-879c-4fb618f7ac61" />
+
+<img width="1271" height="790" alt="sharepoint8-8" src="https://github.com/user-attachments/assets/a749f35a-ba33-4ab6-bb48-9154147572ec" />
+
+I believe this is because the helpdesk site is only allowing me to add individual users, and only recognizing individual users and the helpdesk group.
+
+There is another way to share the ice cream, though. If we select the ticket and select Share, we can enter the group and share it as a file. When we do this at the file sharing level and not the helpdesk application level, the group appears and is recognized, even though I changed the file sharing settings.
+
+<img width="1269" height="790" alt="sharepoint8-11" src="https://github.com/user-attachments/assets/48751e77-e2be-4e9a-b2a1-915bf8d9e8e1" />
+<img width="477" height="287" alt="sharepoint8-12" src="https://github.com/user-attachments/assets/2432b94b-3bde-4859-b36d-85da60e2748a" />
 
 ### Creating a Communication Site
 <img width="1271" height="793" alt="sharepoint11" src="https://github.com/user-attachments/assets/350c482a-e9f2-4736-8981-eefa1efceddf" />
