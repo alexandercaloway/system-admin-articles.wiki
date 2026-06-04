@@ -64,6 +64,8 @@ She also has access to Microsoft Loop, a WordPress-like content management syste
 
 <img width="1273" height="792" alt="teams12" src="https://github.com/user-attachments/assets/7691a6bd-457b-4438-900d-7ffe76a87b6c" />
 
+## Integration With SharePoint
+
 If you click the + on the top taskbar, however, you can add new tabs for new apps. Teams has major integration with other apps, which is very helpful. This integration includes SharePoint. If you add SharePoint, you'll see this screen:
 
 <img width="597" height="602" alt="teams13" src="https://github.com/user-attachments/assets/c4c44bca-b6bf-4144-9225-c000bf1ddaf3" />
