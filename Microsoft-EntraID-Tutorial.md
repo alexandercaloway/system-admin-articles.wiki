@@ -4,15 +4,15 @@
 
 ## Enrolling A Host In EntraID 
 
-## Managing Users and Groups in EntraID
+## Adding A User in EntraID
+
+## Creating A Dynamic Group
 
 ## Hybrid Management For Local Active Directory
 
 ## Creating A Risk Policy
 
 Attribute-Based Access Control
-
-## Creating A Dynamic Group
 
 ## Separation of Admin Duties
 
