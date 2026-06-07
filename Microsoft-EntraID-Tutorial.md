@@ -2,20 +2,51 @@
 
 ## What is EntraID?
 
-## Enrolling A Host In EntraID 
+<img width="1040" height="778" alt="entra1" src="https://github.com/user-attachments/assets/7faa4466-9354-4dc3-b093-040a64d7a733" />
 
 ## Adding A User in EntraID
 
+<img width="1043" height="779" alt="entra13" src="https://github.com/user-attachments/assets/2a139557-b6be-4926-9b30-b6ea0268d3f5" />
+<img width="1040" height="777" alt="entra14" src="https://github.com/user-attachments/assets/d8ab93dd-a15b-48a5-8dee-504f557bd81e" />
+<img width="1035" height="777" alt="entra15" src="https://github.com/user-attachments/assets/eaee2c54-53d0-407e-afa0-510429cf5d5a" />
+<img width="767" height="603" alt="entra16" src="https://github.com/user-attachments/assets/bf680213-e4a2-418f-879f-2db0cbf14eb8" />
+<img width="773" height="604" alt="entra17" src="https://github.com/user-attachments/assets/d2d74a9e-a566-4e3d-ae9b-c323df926aca" />
+<img width="771" height="498" alt="entra18" src="https://github.com/user-attachments/assets/171ac891-b22d-41e8-9bf1-ea9fb6f5b2b0" />
+
 ## Creating A Dynamic Group
 
-## Hybrid Management For Local Active Directory
+<img width="1043" height="778" alt="entra19" src="https://github.com/user-attachments/assets/cda23247-f6ce-40cc-8046-4d8f3d8ba48f" />
+<img width="1037" height="777" alt="entra20" src="https://github.com/user-attachments/assets/50e34845-3e77-4421-8e55-1ca3125ce81c" />
+<img width="582" height="613" alt="entra21" src="https://github.com/user-attachments/assets/7847113c-20a7-44f2-8197-c904bcec77cb" />
+<img width="543" height="193" alt="entra22" src="https://github.com/user-attachments/assets/249f56c5-caea-4b33-9b53-860780353dd7" />
+<img width="793" height="390" alt="entra23" src="https://github.com/user-attachments/assets/82a7315e-d8dc-42e9-9670-49e24f876a43" />
+<img width="660" height="611" alt="entra24" src="https://github.com/user-attachments/assets/08b3c96e-05a7-4985-aae5-43073b44fa93" />
+<img width="801" height="612" alt="entra25" src="https://github.com/user-attachments/assets/a66107e1-51b7-4633-988a-8daa2dc4f030" />
+<img width="799" height="494" alt="entra26" src="https://github.com/user-attachments/assets/7d30cfa6-336b-4cdd-b161-34fc1a654e7f" />
+
+## Enrolling A Host In EntraID 
+
+<img width="1041" height="779" alt="entra2" src="https://github.com/user-attachments/assets/d21e65f4-932f-41c7-b5c0-f6a371e96fe1" />
+<img width="1035" height="775" alt="entra3" src="https://github.com/user-attachments/assets/7ffb985f-ba16-4a24-b2fe-692269881aff" />
+<img width="691" height="298" alt="entra4" src="https://github.com/user-attachments/assets/4b6ac623-08fb-473e-9850-f49f423396a2" />
+<img width="811" height="637" alt="entra5" src="https://github.com/user-attachments/assets/55da053c-70d2-4fdc-87f0-fda55a88aa60" />
+<img width="1400" height="779" alt="entra6" src="https://github.com/user-attachments/assets/791226c6-f52e-44bb-b77a-9bf9a4738036" />
+<img width="1042" height="774" alt="entra7" src="https://github.com/user-attachments/assets/2daad406-0c39-40de-9021-21eaafec7db8" />
+<img width="1038" height="740" alt="entra8" src="https://github.com/user-attachments/assets/0b742184-817f-4ba2-95a4-d16425e0dabf" />
+<img width="1039" height="778" alt="entra9" src="https://github.com/user-attachments/assets/633f5fa2-e247-47ec-8c8c-d93909e063cb" />
+<img width="954" height="473" alt="entra10" src="https://github.com/user-attachments/assets/27020ae5-9500-40ec-bd9c-eb12a2ea9ca9" />
+<img width="1036" height="779" alt="entra11" src="https://github.com/user-attachments/assets/1d8364dd-5fc5-4c93-89d4-deea74549acc" />
+<img width="1041" height="780" alt="entra12" src="https://github.com/user-attachments/assets/e1546f03-bf75-4da1-ad8c-3831babce507" />
 
 ## Creating A Risk Policy
 
-Attribute-Based Access Control
+Attribute-Based Access Control. Assign a risk policy to windows 10 and trigger it
 
 ## Separation of Admin Duties
 
-Administrative unit and admin roles
+Administrative unit and admin roles.
 
 ## Single Sign-on & MFA
+
+Allow single sign on onto Microsoft 365 and non Microsoft app on windows 10
+
