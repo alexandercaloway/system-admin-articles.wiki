@@ -54,7 +54,12 @@
 
 ## Separation of Admin Duties
 
-Administrative unit and admin roles.
+<img width="1038" height="778" alt="entra35" src="https://github.com/user-attachments/assets/0431120f-8296-4a1c-ac64-4b9c9149a5b7" />
+<img width="801" height="586" alt="entra36" src="https://github.com/user-attachments/assets/e83d42f4-655e-4647-a3a3-693e4767945d" />
+<img width="696" height="230" alt="entra37" src="https://github.com/user-attachments/assets/993f363f-db2c-491b-913c-009a1efe23fb" />
+<img width="1041" height="776" alt="entra38" src="https://github.com/user-attachments/assets/61f3db64-edfb-463b-be9c-04bc5e6ef7da" />
+<img width="794" height="582" alt="entra39" src="https://github.com/user-attachments/assets/b26cdefd-96fa-40a1-874e-039113491821" />
+<img width="1040" height="778" alt="entra40" src="https://github.com/user-attachments/assets/ffe986d5-3eb9-4781-8115-0d8868949361" />
 
 ## Single Sign-on & MFA
 
