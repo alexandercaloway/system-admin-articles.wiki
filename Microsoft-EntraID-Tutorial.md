@@ -38,9 +38,19 @@
 <img width="1036" height="779" alt="entra11" src="https://github.com/user-attachments/assets/1d8364dd-5fc5-4c93-89d4-deea74549acc" />
 <img width="1041" height="780" alt="entra12" src="https://github.com/user-attachments/assets/e1546f03-bf75-4da1-ad8c-3831babce507" />
 
+## Hybrid Joining
+
+<img width="1042" height="780" alt="entra28" src="https://github.com/user-attachments/assets/574de479-ab20-486a-8bc6-d72dfa4c7063" />
+<img width="1034" height="647" alt="entra29" src="https://github.com/user-attachments/assets/c553c5ac-2608-4f48-9453-05a51e564b68" />
+<img width="364" height="71" alt="entra30" src="https://github.com/user-attachments/assets/4d8474bf-e210-4fe8-a98e-446293ebd46e" />
+<img width="892" height="630" alt="entra31" src="https://github.com/user-attachments/assets/acf2c9de-89d0-4ed2-aa17-0a4ecc73ec02" />
+<img width="889" height="624" alt="entra32" src="https://github.com/user-attachments/assets/73e8177b-3ca3-4375-8564-b95a6b58a1d2" />
+
 ## Creating A Risk Policy
 
-Attribute-Based Access Control. Assign a risk policy to windows 10 and trigger it
+<img width="889" height="624" alt="entra32" src="https://github.com/user-attachments/assets/7de9ef1e-f1c9-4078-9fe3-e9b1d49e9f0c" />
+<img width="1038" height="778" alt="entra33" src="https://github.com/user-attachments/assets/7d49ff57-23a4-452c-8883-b0397c63ab2a" />
+<img width="1042" height="777" alt="entra34" src="https://github.com/user-attachments/assets/c75481f0-85e4-44b5-b613-4b2a5025be61" />
 
 ## Separation of Admin Duties
 
