@@ -4,4 +4,4 @@ In the sub-folders and sub-files there are details on how to set up different se
 
 By leaning on open-source, the project can save organizations on licensing costs, allowing them to invest in local IT and cybersecurity talent in a time of job market uncertainty. The trixie.local project is aimed at organizations of all sizes, with transferrable knowledge to SOHO networks or enterprise-level networks.
 
-I hope this project can be valuable to rising IT and cybersecurity professionals, organizations, and even individuals seeking to be more safe online. :)
+I hope this project can be valuable to rising IT and cybersecurity professionals, organizations, and even individuals seeking to be safer online. :)
