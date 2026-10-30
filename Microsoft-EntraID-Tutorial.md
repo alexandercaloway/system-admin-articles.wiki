@@ -2,6 +2,10 @@
 
 ## What is EntraID?
 
+Microsoft EntraID, formerly known as the more cool name "Azure Active Directory," is a cloud-based Active Directory for identity management. It has several extra features, like conditional access, event logging, and passwordless authentication. For the most part, this is a beefier, stronger version of Active Directory. And in hybrid setups, you can upload your local Active Directory to the cloud to back it up.
+
+To access EntraID in the Admin Portal, scroll down to the following button:
+
 <img width="1040" height="778" alt="entra1" src="https://github.com/user-attachments/assets/7faa4466-9354-4dc3-b093-040a64d7a733" />
 
 ## Adding A User in EntraID
