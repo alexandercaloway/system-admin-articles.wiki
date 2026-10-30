@@ -82,7 +82,7 @@ As you can see Blizzard is connecting as an admin. Remotely through his personal
 
 <img width="691" height="298" alt="entra4" src="https://github.com/user-attachments/assets/4b6ac623-08fb-473e-9850-f49f423396a2" />
 
-As you can see, the computer is connected now. It also gives you the option to connect to several domains.
+The desktop is connected now. It also gives you the option to connect to several domains.
 
 <img width="811" height="637" alt="entra5" src="https://github.com/user-attachments/assets/55da053c-70d2-4fdc-87f0-fda55a88aa60" />
 
@@ -91,7 +91,7 @@ Blizzard can now sign into the domain on the Windows login screen.
 <img width="1400" height="779" alt="entra6" src="https://github.com/user-attachments/assets/791226c6-f52e-44bb-b77a-9bf9a4738036" />
 <img width="1038" height="740" alt="entra8" src="https://github.com/user-attachments/assets/0b742184-817f-4ba2-95a4-d16425e0dabf" />
 
-As you can see, two devices are enrolled. One is the desktop we just added and the other is an Active Directory sandbox VM I created. The application is a peer-to-peer server that runs automatically once you enroll devices.
+Two devices are now enrolled. One is the desktop we just added, and the other is an Active Directory sandbox VM I created. The application is a peer-to-peer server that runs automatically once you enroll devices.
 
 <img width="1039" height="778" alt="entra9" src="https://github.com/user-attachments/assets/633f5fa2-e247-47ec-8c8c-d93909e063cb" />
 <img width="954" height="473" alt="entra10" src="https://github.com/user-attachments/assets/27020ae5-9500-40ec-bd9c-eb12a2ea9ca9" />
