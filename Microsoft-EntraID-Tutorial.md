@@ -68,13 +68,31 @@ And now, they're in the group. With automation capabilities, dynamic groups pair
 
 ## Enrolling A Host In EntraID 
 
+EntraID, much like a local domain controller, requires hosts to be enrolled into the domain to connect to company resources.
+
+As you can see, our tenant has no apps or devices enrolled currently.
+
 <img width="1041" height="779" alt="entra2" src="https://github.com/user-attachments/assets/d21e65f4-932f-41c7-b5c0-f6a371e96fe1" />
+
+On an alternate Windows device, you can go into the settings > Accounts > Access work or school, or just press the Windows key and type "domain," and click the first result. This should appear either way.
+
 <img width="1035" height="775" alt="entra3" src="https://github.com/user-attachments/assets/7ffb985f-ba16-4a24-b2fe-692269881aff" />
+
+As you can see Blizzard is connecting as an admin. Remotely through his personal computer. This guy must not know much about security. I bet he clicked "stay signed in" to generate a token, and now the attackers can just dupe the token and bypass the authentication entirely. Hopefully he understands conditional access to save his own butt. (More on that later.)
+
 <img width="691" height="298" alt="entra4" src="https://github.com/user-attachments/assets/4b6ac623-08fb-473e-9850-f49f423396a2" />
+
+As you can see, the computer is connected now. It also gives you the option to connect to several domains.
+
 <img width="811" height="637" alt="entra5" src="https://github.com/user-attachments/assets/55da053c-70d2-4fdc-87f0-fda55a88aa60" />
+
+Blizzard can now sign into the domain on the Windows login screen.
+
 <img width="1400" height="779" alt="entra6" src="https://github.com/user-attachments/assets/791226c6-f52e-44bb-b77a-9bf9a4738036" />
-<img width="1042" height="774" alt="entra7" src="https://github.com/user-attachments/assets/2daad406-0c39-40de-9021-21eaafec7db8" />
 <img width="1038" height="740" alt="entra8" src="https://github.com/user-attachments/assets/0b742184-817f-4ba2-95a4-d16425e0dabf" />
+
+As you can see, two devices are enrolled. One is the desktop we just added and the other is an Active Directory sandbox VM I created. The application is a peer-to-peer server that runs automatically once you enroll devices.
+
 <img width="1039" height="778" alt="entra9" src="https://github.com/user-attachments/assets/633f5fa2-e247-47ec-8c8c-d93909e063cb" />
 <img width="954" height="473" alt="entra10" src="https://github.com/user-attachments/assets/27020ae5-9500-40ec-bd9c-eb12a2ea9ca9" />
 <img width="1036" height="779" alt="entra11" src="https://github.com/user-attachments/assets/1d8364dd-5fc5-4c93-89d4-deea74549acc" />
