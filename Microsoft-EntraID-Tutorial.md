@@ -14,22 +14,56 @@ You will be HTTPS'd away to the magical land of entra.microsoft.com. Welcome to 
 
 <img width="1043" height="779" alt="entra13" src="https://github.com/user-attachments/assets/2a139557-b6be-4926-9b30-b6ea0268d3f5" />
 
-Click New User and you should see this page: 
+Click New User and you should see this page. Let's make Ashburn a new account. (Not to be confused with Ashburn, the city in Virginia with a major data center problem.) He needs it for blacksmithing for some reason.
 
 <img width="1035" height="777" alt="entra15" src="https://github.com/user-attachments/assets/eaee2c54-53d0-407e-afa0-510429cf5d5a" />
+
+If you want, you can add properties to a user. This function paired with dynamic groups can be very helpful. However in large organizations, you just won't have enough time to write in all these fields for every single user. It's highly recommended to learn to push these properties out to users using PowerShell scripts.
+
 <img width="767" height="603" alt="entra16" src="https://github.com/user-attachments/assets/bf680213-e4a2-418f-879f-2db0cbf14eb8" />
+
+Same thing with groups. Let's make sure Ashburn is in both the Microsoft 365 tech team group and the security group. 
+
 <img width="773" height="604" alt="entra17" src="https://github.com/user-attachments/assets/d2d74a9e-a566-4e3d-ae9b-c323df926aca" />
+
+Huzzah, Ashburn now exists!
+
 <img width="771" height="498" alt="entra18" src="https://github.com/user-attachments/assets/171ac891-b22d-41e8-9bf1-ea9fb6f5b2b0" />
 
 ## Creating A Dynamic Group
 
+The members of dynamic groups change based on the members' properties. For example, maybe "Marketing" is a dynamic group, and if Ashburn had "Marketing" under their Department property, they would automatically join that group.
+
+Let's try that, but with a Blacksmith group. Click Groups on the sidebar:
+
 <img width="1043" height="778" alt="entra19" src="https://github.com/user-attachments/assets/cda23247-f6ce-40cc-8046-4d8f3d8ba48f" />
+
+You'll see "Dynamic groups." Click "New group' above Overview.
+
 <img width="1037" height="777" alt="entra20" src="https://github.com/user-attachments/assets/50e34845-3e77-4421-8e55-1ca3125ce81c" />
+
+We can choose "Dynamic User" as the membership type:
+
 <img width="582" height="613" alt="entra21" src="https://github.com/user-attachments/assets/7847113c-20a7-44f2-8197-c904bcec77cb" />
+
+Add a dynamic query to the group.
+
 <img width="543" height="193" alt="entra22" src="https://github.com/user-attachments/assets/249f56c5-caea-4b33-9b53-860780353dd7" />
+
+Basically what this rule says is, "if jobTitle is Blacksmith, you're in this group."
+
 <img width="793" height="390" alt="entra23" src="https://github.com/user-attachments/assets/82a7315e-d8dc-42e9-9670-49e24f876a43" />
+
+Ashburn is not in the group yet, because they don't have the correct property.
+
 <img width="660" height="611" alt="entra24" src="https://github.com/user-attachments/assets/08b3c96e-05a7-4985-aae5-43073b44fa93" />
+
+Let's change that:
+
 <img width="801" height="612" alt="entra25" src="https://github.com/user-attachments/assets/a66107e1-51b7-4633-988a-8daa2dc4f030" />
+
+And now, they're in the group. With automation capabilities, dynamic groups paired with PowerShell scripting can be a huge timesaver if employees move around the company.
+
 <img width="799" height="494" alt="entra26" src="https://github.com/user-attachments/assets/7d30cfa6-336b-4cdd-b161-34fc1a654e7f" />
 
 ## Enrolling A Host In EntraID 
