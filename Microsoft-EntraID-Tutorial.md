@@ -10,8 +10,12 @@ To access EntraID in the Admin Portal, scroll down to the following button:
 
 ## Adding A User in EntraID
 
+You will be HTTPS'd away to the magical land of entra.microsoft.com. Welcome to the Entra Portal. Click Users and we can start adding a user using the following steps:
+
 <img width="1043" height="779" alt="entra13" src="https://github.com/user-attachments/assets/2a139557-b6be-4926-9b30-b6ea0268d3f5" />
-<img width="1040" height="777" alt="entra14" src="https://github.com/user-attachments/assets/d8ab93dd-a15b-48a5-8dee-504f557bd81e" />
+
+Click New User and you should see this page: 
+
 <img width="1035" height="777" alt="entra15" src="https://github.com/user-attachments/assets/eaee2c54-53d0-407e-afa0-510429cf5d5a" />
 <img width="767" height="603" alt="entra16" src="https://github.com/user-attachments/assets/bf680213-e4a2-418f-879f-2db0cbf14eb8" />
 <img width="773" height="604" alt="entra17" src="https://github.com/user-attachments/assets/d2d74a9e-a566-4e3d-ae9b-c323df926aca" />
