@@ -100,8 +100,18 @@ Two devices are now enrolled. One is the desktop we just added, and the other is
 
 ## Hybrid Joining
 
+Many organizations still have a local domain controller, so Microsoft offers a way to sync local AD to the AD in the cloud known as Entra. This makes it easy to migrate to a Microsoft 365 infrastructure from a pre-cloud era infrastructure.
+
+As you can see, Localactivedirectory Lover is in the Synced Users folder. Traitor.
+
 <img width="1042" height="780" alt="entra28" src="https://github.com/user-attachments/assets/574de479-ab20-486a-8bc6-d72dfa4c7063" />
+
+To connect, go to the Entra Portal and click Entra Connect. You'll have to download a sync agent and install it.
+
 <img width="1034" height="647" alt="entra29" src="https://github.com/user-attachments/assets/c553c5ac-2608-4f48-9453-05a51e564b68" />
+
+The Microsoft Entra Connect Sync agent is, in this case, taking the local Active Directory forest, "sandbox.local," and syncing it with the tenant in the data center.
+
 <img width="364" height="71" alt="entra30" src="https://github.com/user-attachments/assets/4d8474bf-e210-4fe8-a98e-446293ebd46e" />
 <img width="892" height="630" alt="entra31" src="https://github.com/user-attachments/assets/acf2c9de-89d0-4ed2-aa17-0a4ecc73ec02" />
 <img width="889" height="624" alt="entra32" src="https://github.com/user-attachments/assets/73e8177b-3ca3-4375-8564-b95a6b58a1d2" />
