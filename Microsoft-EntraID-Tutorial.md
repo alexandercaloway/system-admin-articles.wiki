@@ -96,7 +96,11 @@ Two devices are now enrolled. One is the desktop we just added, and the other is
 <img width="1039" height="778" alt="entra9" src="https://github.com/user-attachments/assets/633f5fa2-e247-47ec-8c8c-d93909e063cb" />
 <img width="954" height="473" alt="entra10" src="https://github.com/user-attachments/assets/27020ae5-9500-40ec-bd9c-eb12a2ea9ca9" />
 <img width="1036" height="779" alt="entra11" src="https://github.com/user-attachments/assets/1d8364dd-5fc5-4c93-89d4-deea74549acc" />
+
+The "unmanaged" devices are those without a Microsoft InTune agent installed on them for remote config, patch management, and data loss prevention. For more on that, see my Microsoft Intune guide.
+
 <img width="1041" height="780" alt="entra12" src="https://github.com/user-attachments/assets/e1546f03-bf75-4da1-ad8c-3831babce507" />
+
 
 ## Hybrid Joining
 
@@ -109,10 +113,10 @@ As you can see, Localactivedirectory Lover is in the Synced Users folder. Traito
 To connect, go to the Entra Portal and click Entra Connect. You'll have to download a sync agent and install it.
 
 <img width="1034" height="647" alt="entra29" src="https://github.com/user-attachments/assets/c553c5ac-2608-4f48-9453-05a51e564b68" />
+<img width="364" height="71" alt="entra30" src="https://github.com/user-attachments/assets/4d8474bf-e210-4fe8-a98e-446293ebd46e" />
 
 The Microsoft Entra Connect Sync agent is, in this case, taking the local Active Directory forest, "sandbox.local," and syncing it with the tenant in the data center.
 
-<img width="364" height="71" alt="entra30" src="https://github.com/user-attachments/assets/4d8474bf-e210-4fe8-a98e-446293ebd46e" />
 <img width="892" height="630" alt="entra31" src="https://github.com/user-attachments/assets/acf2c9de-89d0-4ed2-aa17-0a4ecc73ec02" />
 <img width="889" height="624" alt="entra32" src="https://github.com/user-attachments/assets/73e8177b-3ca3-4375-8564-b95a6b58a1d2" />
 
