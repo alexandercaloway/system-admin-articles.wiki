@@ -138,18 +138,41 @@ Let's click on Emerging Threats, as I think phishing is the biggest threat to an
 
 This page will show you the details of the policy. You can determine whether or not to turn it on immediately, see which groups are impacted, see which of the cloud apps are impacted, and what access controls are being put in place.
 
-If you wanted to make your own conditional access policy using groups you made yourself. you could follow the outline of one of these templates.
+<img width="1286" height="949" alt="entra42" src="https://github.com/user-attachments/assets/e4b89f8c-e33b-415e-a8ff-2340a1f0a620" />
+
+If you wanted to make a more granular conditional access policy using users and groups you made yourself. you could follow the outline of one of these templates.
 
 ## Separation of Admin Duties
 
+In NIST 800-171, there is an idea known as "separation of duties." It basically means that one person should not have control of the entire network, or ideally even access to the entire network. This way if one of the admins "wins a free iPad," only part of the network is infected with the ransomware. Segment your networks, folks.
+
+Click Roles & admins on the sidebar, and you'll see a massive list of admin roles we could select. Let's create a new custom role, though.
+
 <img width="1038" height="778" alt="entra35" src="https://github.com/user-attachments/assets/0431120f-8296-4a1c-ac64-4b9c9149a5b7" />
+
+Here we could choose granular permissions for an admin role based on the minimum privileges they need to do their job.
+
 <img width="801" height="586" alt="entra36" src="https://github.com/user-attachments/assets/e83d42f4-655e-4647-a3a3-693e4767945d" />
+
+The diagram below shows the concept of an administrative unit. Admin units are portions of a network that only certain admins have access to and control over. For example, the admins at the bottom only have power in the business school. This way, if they were compromised, only the business school would be affected. Though, I think business majors would be too busy partying to notice a cyberattack on the school infrastructure anyways.
+
 <img width="696" height="230" alt="entra37" src="https://github.com/user-attachments/assets/993f363f-db2c-491b-913c-009a1efe23fb" />
+
+Let's add an admin unit. (The button to do this is also under the Roles & admins page, seen on the sidebar.) This unit will manage the castle.
+
 <img width="1041" height="776" alt="entra38" src="https://github.com/user-attachments/assets/61f3db64-edfb-463b-be9c-04bc5e6ef7da" />
+
+Here, we can decide what permissions the admins actually have in this unit.
+
 <img width="794" height="582" alt="entra39" src="https://github.com/user-attachments/assets/b26cdefd-96fa-40a1-874e-039113491821" />
+
+As you can see, there are now separate administrative units for the castle and the non-castle. However, the non-castle staff supposedly didn't know they had an off-site base to manage until recently. King ProxMox won't be happy about this one.
+
 <img width="1040" height="778" alt="entra40" src="https://github.com/user-attachments/assets/ffe986d5-3eb9-4781-8115-0d8868949361" />
 
-## Single Sign-on & MFA
+Administrative units are a form of network segmentation. Pair that with separation of duties, and you can significantly reduce the impacts if a cyberattack occurs.
 
-Allow single sign on onto Microsoft 365 and non Microsoft app on windows 10
+## Conclusion (sort of)
+
+There are many more capabilities of EntraID, such as Single-sign on between cloud apps and MFA management and enforcement. More on this to come later!
 
