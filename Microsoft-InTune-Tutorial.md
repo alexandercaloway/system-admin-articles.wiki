@@ -21,18 +21,38 @@ Which is odd, because we added a Windows 11 desktop in EntraID... Enrolling a de
 
 <img width="1719" height="976" alt="intune3" src="https://github.com/user-attachments/assets/9cef21eb-0055-4da3-bd1c-6cde540af988" />
 
-Click 
+Click Device onboarding on the page we were on in the InTune portal. Select Enrollment.
 
 <img width="1721" height="979" alt="intune4" src="https://github.com/user-attachments/assets/ab2f460c-b806-4bbc-92f1-c64330aa9d3a" />
 
+Click Device Platform Restriction.
 
 <img width="1222" height="841" alt="intune5" src="https://github.com/user-attachments/assets/c212c0e5-002b-45ba-b948-2639637dfa55" />
 
+There is a default restriction placed on all users. Click it to see the details.
 
 <img width="1721" height="593" alt="intune6" src="https://github.com/user-attachments/assets/7cb6aa52-674a-41ce-b635-6c3a453d962f" />
 
+As you can see, you are able to choose which operating systems can be added to InTune.
 
 <img width="1497" height="936" alt="intune7" src="https://github.com/user-attachments/assets/55830316-e78f-4ac3-ad3c-683b1df92e70" />
+
+Let's enroll an Android device into InTune. To do so, you will need to install the InTune Company Portal app from Google Play. If you're unsure of which one is the real one, it's the one with 50 million downloads and 2.5 stars.
+
+<img width="1705" height="972" alt="intune8" src="https://github.com/user-attachments/assets/2220c369-1b1b-4317-9ce4-06e44b27e8de" />
+
+You will need to sign into your MS 365 account, and then your device will be enrolled in the mobile device management.
+
+Here's how to add a Windows device, assuming it isn't already added when joined to the EntraID domain:
+
+<img width="1194" height="926" alt="intune9" src="https://github.com/user-attachments/assets/6a3d64be-01ff-47f3-a778-5de717663351" />
+
+<img width="648" height="628" alt="intune10" src="https://github.com/user-attachments/assets/e347c751-feb1-4d26-9196-eefba2608bd5" />
+
+<img width="1194" height="927" alt="intune11" src="https://github.com/user-attachments/assets/5a2ae764-f7ef-4c0a-9b6a-7ba69c1aa8f4" />
+
+
+<img width="645" height="626" alt="intune12" src="https://github.com/user-attachments/assets/cef4a553-b401-4668-a52b-ed7c579e5d6f" />
 
 ## Managing Enrolled Devices
 
