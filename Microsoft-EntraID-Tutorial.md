@@ -122,8 +122,23 @@ The Microsoft Entra Connect Sync agent is, in this case, taking the local Active
 
 ## Creating A Risk Policy
 
+Crazy idea. The Knights of ProxMox's corporate building is in, uh, let's say ProxMox-land. So maybe anyone trying to authenticate who isn't currently located in ProxMox-land should be trusted less than someone who is. And maybe admins should be held to stricter requirements for logging in, such as software having to be up-to-date to reduce the risk posed by compromised devices. Maybe if a device can't pass an antivirus check, or Microsoft Defender for Endpoints detects anything off, the authentication packets should be dropped.
+
+This is the basis of conditional access. Under various conditions, the amount of access can be altered. As you can see, you can set a rule to enforce that if a device is not InTune compliant (that is, compliant with a policy defined in Microsoft Intune), admins cannot sign into it.
+
 <img width="1038" height="778" alt="entra33" src="https://github.com/user-attachments/assets/7d49ff57-23a4-452c-8883-b0397c63ab2a" />
+
+Let's look at these templates. There are suggestions for a zero trust policy, which is always a good choice for security. 
+
 <img width="1042" height="777" alt="entra34" src="https://github.com/user-attachments/assets/c75481f0-85e4-44b5-b613-4b2a5025be61" />
+
+Let's click on Emerging Threats, as I think phishing is the biggest threat to an organization's IT infrastructure. Click Review + Create.
+
+<img width="1283" height="939" alt="entra41" src="https://github.com/user-attachments/assets/f6e6eb73-a3e8-4139-a3d4-212ef2bda1e2" />
+
+This page will show you the details of the policy. You can determine whether or not to turn it on immediately, see which groups are impacted, see which of the cloud apps are impacted, and what access controls are being put in place.
+
+If you wanted to make your own conditional access policy using groups you made yourself. you could follow the outline of one of these templates.
 
 ## Separation of Admin Duties
 
