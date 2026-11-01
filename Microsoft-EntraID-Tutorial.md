@@ -122,7 +122,6 @@ The Microsoft Entra Connect Sync agent is, in this case, taking the local Active
 
 ## Creating A Risk Policy
 
-<img width="889" height="624" alt="entra32" src="https://github.com/user-attachments/assets/7de9ef1e-f1c9-4078-9fe3-e9b1d49e9f0c" />
 <img width="1038" height="778" alt="entra33" src="https://github.com/user-attachments/assets/7d49ff57-23a4-452c-8883-b0397c63ab2a" />
 <img width="1042" height="777" alt="entra34" src="https://github.com/user-attachments/assets/c75481f0-85e4-44b5-b613-4b2a5025be61" />
 
