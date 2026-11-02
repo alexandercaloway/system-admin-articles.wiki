@@ -37,22 +37,43 @@ As you can see, you are able to choose which operating systems can be added to I
 
 <img width="1497" height="936" alt="intune7" src="https://github.com/user-attachments/assets/55830316-e78f-4ac3-ad3c-683b1df92e70" />
 
-Let's enroll an Android device into InTune. To do so, you will need to install the InTune Company Portal app from Google Play. If you're unsure of which one is the real one, it's the one with 50 million downloads and 2.5 stars.
+### Enrolling Android
+
+Let's enroll an Android device into InTune. To do so, you will need to install the InTune Company Portal app from Google Play. If you're unsure of which one is the real one, it's the one with 50 million downloads and 2.6 stars.
 
 <img width="1705" height="972" alt="intune8" src="https://github.com/user-attachments/assets/2220c369-1b1b-4317-9ce4-06e44b27e8de" />
 
-You will need to sign into your MS 365 account, and then your device will be enrolled in the mobile device management.
+You will need to sign into your MS 365 account, and then your device will be enrolled in the mobile device management. Within the InTune Company Portal app, you can access all your other work-related apps. This allows the Knights of ProxMox to ensure the data on their employee's mobile devices aren't falling into the hands of evildoers around the kingdom.
 
-Here's how to add a Windows device, assuming it isn't already added when joined to the EntraID domain:
+### Enrolling Windows
+
+Here's how to add a Windows device, assuming it isn't already added when joined to the EntraID domain. Go to Accounts and select Enroll only in device management.
 
 <img width="1194" height="926" alt="intune9" src="https://github.com/user-attachments/assets/6a3d64be-01ff-47f3-a778-5de717663351" />
 
+Enter your domain credentials, and be prepared to MFA. This will link your user account to this device, and add the device to InTune. Note that there is a default limit of five devices that can be added per user.
+
 <img width="648" height="628" alt="intune10" src="https://github.com/user-attachments/assets/e347c751-feb1-4d26-9196-eefba2608bd5" />
+
+Install the Company Portal app from the Microsoft Store.
 
 <img width="1194" height="927" alt="intune11" src="https://github.com/user-attachments/assets/5a2ae764-f7ef-4c0a-9b6a-7ba69c1aa8f4" />
 
+Pick the correct account.
 
 <img width="645" height="626" alt="intune12" src="https://github.com/user-attachments/assets/cef4a553-b401-4668-a52b-ed7c579e5d6f" />
+
+As you can see, we are now in the company portal, and the admins can make apps available to Blizzard at their discretion.
+
+<img width="1199" height="928" alt="intune14" src="https://github.com/user-attachments/assets/ac98ff26-1d9c-4d19-94f2-f78683ec73b7" />
+
+The reason why the device was not automatically enrolled was due to a default setting. To automatically enroll Windows devices in InTune upon EntraID domain join, go back to the Enrollment page, click Automatic Enrollment, and set this setting to "All."
+
+<img width="920" height="839" alt="intune13" src="https://github.com/user-attachments/assets/bb7b84a6-793d-4a6f-8450-cf86ab2fca15" />
+
+### Enrolling Apple
+
+
 
 ## Managing Enrolled Devices
 
