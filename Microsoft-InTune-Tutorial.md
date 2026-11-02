@@ -43,7 +43,13 @@ Let's enroll an Android device into InTune. To do so, you will need to install t
 
 <img width="1705" height="972" alt="intune8" src="https://github.com/user-attachments/assets/2220c369-1b1b-4317-9ce4-06e44b27e8de" />
 
-You will need to sign into your MS 365 account, and then your device will be enrolled in the mobile device management. Within the InTune Company Portal app, you can access all your other work-related apps. This allows the Knights of ProxMox to ensure the data on their employee's mobile devices aren't falling into the hands of evildoers around the kingdom.
+In the app, it will show an error that this device doesn't meet the Knights of Proxmox's requirements for enrolling. This is because  we haven't created a managed Google Play account yet. Simply installing the company portal app will not enroll the device. Go to Devices > Android > Enrollment, and select Managed Google Play.
+
+<img width="1224" height="791" alt="intune19" src="https://github.com/user-attachments/assets/a4de3659-0a23-40f4-ad3f-8dc8f2d63ef0" />
+
+phone screenshots
+
+You will need to sign into your MS 365 account, and then your device will be connected to the mobile device management. However, you won't be enrolled just yet. You should see a red exclamation mark next to your Within the InTune Company Portal app, you can access all your other work-related apps. This allows the Knights of ProxMox to ensure the data on their employee's mobile devices aren't falling into the hands of evildoers around the kingdom.
 
 ### Enrolling Windows
 
@@ -67,15 +73,17 @@ As you can see, we are now in the company portal, and the admins can make apps a
 
 <img width="1199" height="928" alt="intune14" src="https://github.com/user-attachments/assets/ac98ff26-1d9c-4d19-94f2-f78683ec73b7" />
 
+Back in InTune, we have a Windows and Android device added.
+
 The reason why the device was not automatically enrolled was due to a default setting. To automatically enroll Windows devices in InTune upon EntraID domain join, go back to the Enrollment page, click Automatic Enrollment, and set this setting to "All."
 
 <img width="920" height="839" alt="intune13" src="https://github.com/user-attachments/assets/bb7b84a6-793d-4a6f-8450-cf86ab2fca15" />
 
 ### Enrolling Apple
 
+I do not have an Apple device for testing, so I will use screenshots from another video for this explanation.
 
-
-## Managing Enrolled Devices
+## Managing Enrolled Devices (Runtime Permissions
 
 ## EntraID Permissions & Settings
 
@@ -87,7 +95,7 @@ enterprise state roaming (GP synced with cloud)
 
 windows and mac
 
-## Pushing An App To Windows Endpoints
+## Pushing An App To Endpoints
 
 add an app to windows profile (candy crush/subway surfers lol)
 
