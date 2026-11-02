@@ -95,7 +95,7 @@ enterprise state roaming (GP synced with cloud)
 
 windows and mac
 
-## Pushing An App To Endpoints
+## Pushing An App To Windows Endpoints
 
 add an app to windows profile (candy crush/subway surfers lol)
 
