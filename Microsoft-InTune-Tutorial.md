@@ -54,8 +54,8 @@ As you can see, we have set up Managed Google Play for our tenant.
 <img width="421" height="257" alt="intune17" src="https://github.com/user-attachments/assets/a0673db2-e872-4436-a53a-6d5df78a3339" />
 
 You can now access all your other work-related apps. This allows the Knights of ProxMox to ensure the data on their employee's mobile devices aren't falling into the hands of evildoers around the kingdom.
-<img width="1080" height="2400" alt="Screenshot_20261102_131640_One UI Home" src="https://github.com/user-attachments/assets/f4027d62-d83f-49e5-a890-e5c73fc8deba" />
 <img width="1080" height="2400" alt="Screenshot_20261102_081834_Device Policy" src="https://github.com/user-attachments/assets/1d2fcbcd-b5d2-4e4e-9c14-9e538629cbea" />
+<img width="1080" height="2400" alt="Screenshot_20261102_131640_One UI Home" src="https://github.com/user-attachments/assets/f4027d62-d83f-49e5-a890-e5c73fc8deba" />
 
 
 
