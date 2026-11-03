@@ -55,9 +55,12 @@ You will be transferred to a Google wizard to create your managed account.
 
 <img width="1400" height="809" alt="intune16" src="https://github.com/user-attachments/assets/380199e0-fad0-4ff4-b903-40d17405972e" />
 
-You will need to sign into your MS 365 account, and then your device will be connected to the mobile device management. However, you won't be enrolled just yet. You should see a red exclamation mark next to your Within the InTune Company Portal app.
+However, our Android device isn't enrolled just yet. There is a red exclamation mark next to your Within the InTune Company Portal app.
 
 <img width="1080" height="2400" alt="Screenshot_20261102_081719_Company Portal" src="https://github.com/user-attachments/assets/7178c4c8-6b0d-49d2-afcf-a62e33121ab7" />
+
+We need to set up the work profile for this device. This step may seem extra. We have to do this because we authorized Google Play using this account, but the company portal app still needs to be tied to a user account for management and accounting purposes. Hence "This device is not managed." We could theoretically now log in as Shockstrike or Asburn or anyone else in the organization, but this is Blizzard's device so we will set it up for him.
+
 <img width="1080" height="2400" alt="Screenshot_20261102_081826_Work Setup" src="https://github.com/user-attachments/assets/237ac7d3-aba1-41e7-bbb6-24325479296e" />
 
 
@@ -65,7 +68,7 @@ As you can see, we have set up Managed Google Play for our tenant.
 
 <img width="421" height="257" alt="intune17" src="https://github.com/user-attachments/assets/a0673db2-e872-4436-a53a-6d5df78a3339" />
 
-You can now access all your other work-related apps. This allows the Knights of ProxMox to ensure the data on their employee's mobile devices aren't falling into the hands of evildoers around the kingdom.
+Blizzard can now access all his other work-related apps. This allows the Knights of ProxMox to ensure the data on their employee's mobile devices aren't falling into the hands of evildoers around the kingdom.
 
 <img width="1080" height="2400" alt="Screenshot_20261102_081834_Device Policy" src="https://github.com/user-attachments/assets/1d2fcbcd-b5d2-4e4e-9c14-9e538629cbea" />
 
@@ -103,7 +106,10 @@ The reason why the device was not automatically enrolled was due to a default se
 
 ### Enrolling Apple
 
-I do not have an Apple device for testing, so I will use screenshots from another video for this explanation.
+I do not have an Apple device for testing, so I will use screenshots from [[text](url)](https://www.youtube.com/watch?v=mJyv6YcHi7c) for this explanation.
+And here's the full URL in case you don't trust my strange hyperlink: https://www.youtube.com/watch?v=mJyv6YcHi7c
+
+
 
 ## Managing Enrolled Devices (Runtime Permissions & Microsoft Defender for Endpoints)
 
