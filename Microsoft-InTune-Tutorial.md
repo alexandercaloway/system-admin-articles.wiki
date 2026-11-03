@@ -106,7 +106,7 @@ The reason why the device was not automatically enrolled was due to a default se
 
 ### Enrolling Apple
 
-I do not have an Apple device for testing, so I will use screenshots from [[text]this video(url)](https://www.youtube.com/watch?v=mJyv6YcHi7c) for this explanation.
+I do not have an Apple device for testing, so I will use screenshots from [this video](https://www.youtube.com/watch?v=mJyv6YcHi7c) for this explanation.
 And here's the full URL in case you don't trust my strange hyperlink: https://www.youtube.com/watch?v=mJyv6YcHi7c
 
 
