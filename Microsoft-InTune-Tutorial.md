@@ -47,6 +47,14 @@ In the app, it will show an error that this device doesn't meet the Knights of P
 
 <img width="1224" height="791" alt="intune19" src="https://github.com/user-attachments/assets/a4de3659-0a23-40f4-ad3f-8dc8f2d63ef0" />
 
+As you can see, Managed Google Play is not set up for the organization. Android phones are Google-owned devices, and therefore Google collaborates with Microsoft 365 to offer management services. To proceed, you'll need to consent to allowing Microsoft to "send user and device information to Google." (Note: If you live in a country where GDPR isn't in place, they were probably doing that without your consent anyways.)
+
+<img width="850" height="749" alt="intune15" src="https://github.com/user-attachments/assets/7c297445-6838-4697-b50c-b1d31c45d188" />
+
+You will be transferred to a Google wizard to create your managed account. 
+
+<img width="1400" height="809" alt="intune16" src="https://github.com/user-attachments/assets/380199e0-fad0-4ff4-b903-40d17405972e" />
+
 You will need to sign into your MS 365 account, and then your device will be connected to the mobile device management. However, you won't be enrolled just yet. You should see a red exclamation mark next to your Within the InTune Company Portal app.
 
 <img width="1080" height="2400" alt="Screenshot_20261102_081719_Company Portal" src="https://github.com/user-attachments/assets/7178c4c8-6b0d-49d2-afcf-a62e33121ab7" />
