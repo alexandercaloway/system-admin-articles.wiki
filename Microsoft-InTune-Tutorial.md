@@ -49,15 +49,19 @@ In the app, it will show an error that this device doesn't meet the Knights of P
 
 You will need to sign into your MS 365 account, and then your device will be connected to the mobile device management. However, you won't be enrolled just yet. You should see a red exclamation mark next to your Within the InTune Company Portal app.
 
+<img width="1080" height="2400" alt="Screenshot_20261102_081719_Company Portal" src="https://github.com/user-attachments/assets/7178c4c8-6b0d-49d2-afcf-a62e33121ab7" />
+<img width="1080" height="2400" alt="Screenshot_20261102_081826_Work Setup" src="https://github.com/user-attachments/assets/237ac7d3-aba1-41e7-bbb6-24325479296e" />
+
+
 As you can see, we have set up Managed Google Play for our tenant.
 
 <img width="421" height="257" alt="intune17" src="https://github.com/user-attachments/assets/a0673db2-e872-4436-a53a-6d5df78a3339" />
 
 You can now access all your other work-related apps. This allows the Knights of ProxMox to ensure the data on their employee's mobile devices aren't falling into the hands of evildoers around the kingdom.
+
 <img width="1080" height="2400" alt="Screenshot_20261102_081834_Device Policy" src="https://github.com/user-attachments/assets/1d2fcbcd-b5d2-4e4e-9c14-9e538629cbea" />
+
 <img width="1080" height="2400" alt="Screenshot_20261102_131640_One UI Home" src="https://github.com/user-attachments/assets/f4027d62-d83f-49e5-a890-e5c73fc8deba" />
-
-
 
 ### Enrolling Windows
 
@@ -93,7 +97,7 @@ The reason why the device was not automatically enrolled was due to a default se
 
 I do not have an Apple device for testing, so I will use screenshots from another video for this explanation.
 
-## Managing Enrolled Devices (Runtime Permissions
+## Managing Enrolled Devices (Runtime Permissions & Microsoft Defender for Endpoints)
 
 ## EntraID Permissions & Settings
 
