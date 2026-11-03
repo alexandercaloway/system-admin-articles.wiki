@@ -47,9 +47,17 @@ In the app, it will show an error that this device doesn't meet the Knights of P
 
 <img width="1224" height="791" alt="intune19" src="https://github.com/user-attachments/assets/a4de3659-0a23-40f4-ad3f-8dc8f2d63ef0" />
 
-phone screenshots
+You will need to sign into your MS 365 account, and then your device will be connected to the mobile device management. However, you won't be enrolled just yet. You should see a red exclamation mark next to your Within the InTune Company Portal app.
 
-You will need to sign into your MS 365 account, and then your device will be connected to the mobile device management. However, you won't be enrolled just yet. You should see a red exclamation mark next to your Within the InTune Company Portal app, you can access all your other work-related apps. This allows the Knights of ProxMox to ensure the data on their employee's mobile devices aren't falling into the hands of evildoers around the kingdom.
+As you can see, we have set up Managed Google Play for our tenant.
+
+<img width="421" height="257" alt="intune17" src="https://github.com/user-attachments/assets/a0673db2-e872-4436-a53a-6d5df78a3339" />
+
+You can now access all your other work-related apps. This allows the Knights of ProxMox to ensure the data on their employee's mobile devices aren't falling into the hands of evildoers around the kingdom.
+<img width="1080" height="2400" alt="Screenshot_20261102_131640_One UI Home" src="https://github.com/user-attachments/assets/f4027d62-d83f-49e5-a890-e5c73fc8deba" />
+<img width="1080" height="2400" alt="Screenshot_20261102_081834_Device Policy" src="https://github.com/user-attachments/assets/1d2fcbcd-b5d2-4e4e-9c14-9e538629cbea" />
+
+
 
 ### Enrolling Windows
 
@@ -74,6 +82,8 @@ As you can see, we are now in the company portal, and the admins can make apps a
 <img width="1199" height="928" alt="intune14" src="https://github.com/user-attachments/assets/ac98ff26-1d9c-4d19-94f2-f78683ec73b7" />
 
 Back in InTune, we have a Windows and Android device added.
+
+<img width="1221" height="790" alt="intune18" src="https://github.com/user-attachments/assets/7d87e901-6abc-4f4a-a1fc-e4a8e3e9ebac" />
 
 The reason why the device was not automatically enrolled was due to a default setting. To automatically enroll Windows devices in InTune upon EntraID domain join, go back to the Enrollment page, click Automatic Enrollment, and set this setting to "All."
 
