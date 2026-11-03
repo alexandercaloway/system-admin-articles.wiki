@@ -157,31 +157,33 @@ As you can see, there are many capabilities here. Firewalls, disk encryption, ED
 
 <img width="1223" height="788" alt="intune30" src="https://github.com/user-attachments/assets/93395127-c6e9-4e64-bf53-2ddfce2a0831" />
 
-
+You will first see this page to set up Microsoft Defender. Click Get Started.
 
 <img width="1224" height="789" alt="intune33" src="https://github.com/user-attachments/assets/fb72b5e6-081a-4ffa-bf53-6c5bef512f6c" />
 
-
+You will be brought to a wizard. Here you can promote users to the Security Admins and Security Readers roles.
 
 <img width="1225" height="788" alt="intune34" src="https://github.com/user-attachments/assets/0ab1d452-fd4d-45e2-814f-6f3acebaa194" />
 
+Here you can set up email alerts for users. Let's make Ashburn, the blacksmith, receive all the company alerts, without allowing him to access the security center or even read the incident reports. None of that is relevant however because Ashburn doesn't know how to check his email.
 
+Man, I'm glad the Knights of Proxmox's coffers are deep enough for cybersecurity insurance.
 
 <img width="1223" height="790" alt="intune35" src="https://github.com/user-attachments/assets/8db921ca-094e-4ac4-8b18-ec0ab08efae7" />
 
-
+On the next page you can onboard Windows devices: either all devices or only select devices.
 
 <img width="1223" height="788" alt="intune36" src="https://github.com/user-attachments/assets/384e2fe2-9b4d-43f8-a9d5-435f910b7cd8" />
 
-
+Microsoft Defender is capable of creating a default security policy for InTune. However, I want to make my own policy, so I'm going to choose Continue using InTune.
 
 <img width="1223" height="790" alt="intune38" src="https://github.com/user-attachments/assets/75af8dbe-e191-455c-9401-b06d1b75ee8e" />
 
-
+As you can see, we're now all set. If you noticed, it recommends onboarding non-Windows operating systems. Defender also works on Linux, Mac, iOS, and Android.
 
 <img width="1224" height="790" alt="intune39" src="https://github.com/user-attachments/assets/f0ecaec2-eed2-44de-9820-b71e671b9b42" />
 
-Click done, and you will see a dashboard with security information. This is a SIEM solution built into Microsoft 365. Really cool.
+Click Done, and you will see a dashboard with security information. This is a SIEM solution built into Microsoft 365. Really cool.
 
 <img width="1225" height="788" alt="intune31" src="https://github.com/user-attachments/assets/295fd920-19f1-499c-a1ef-d80c93c67c46" />
 
