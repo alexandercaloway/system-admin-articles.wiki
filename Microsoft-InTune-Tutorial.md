@@ -104,14 +104,86 @@ The reason why the device was not automatically enrolled was due to a default se
 
 <img width="920" height="839" alt="intune13" src="https://github.com/user-attachments/assets/bb7b84a6-793d-4a6f-8450-cf86ab2fca15" />
 
-### Enrolling Apple
+### Enrolling Apple (iOS & Apple Mobile)
 
 I do not have an Apple device for testing, so I will use screenshots from [this video](https://www.youtube.com/watch?v=mJyv6YcHi7c) for this explanation.
 And here's the full URL in case you don't trust my strange hyperlink: https://www.youtube.com/watch?v=mJyv6YcHi7c
 
+First, you need to download the app from the App Store.
+
+<img width="1400" height="827" alt="intune20" src="https://github.com/user-attachments/assets/75b7c340-6064-4269-81ca-61ebd469a84a" />
+
+Sign into your MS365 account: 
+
+<img width="1400" height="823" alt="intune21" src="https://github.com/user-attachments/assets/6602a06e-9aa9-45b6-843c-d8faaa30f558" />
+
+It will take you to a wizard, similar to the process to set up Android. However, you will have to download the management profile this time.
+
+<img width="1400" height="822" alt="intune22" src="https://github.com/user-attachments/assets/7aec8851-f2de-4024-bb95-240f14b9887c" />
+
+Don't be afraid of the redirect to a website which initiates a download request. Despite what common sense would dictate, it is not malware.
+
+<img width="1400" height="824" alt="intune23" src="https://github.com/user-attachments/assets/a28538d7-6f36-43c0-b780-74dc7bf1d085" />
+
+Told you. The file didn't automatically set itself up, so you have to go into the settings to install it.
+
+<img width="1400" height="824" alt="intune24" src="https://github.com/user-attachments/assets/fdc486c8-27ad-49f9-97d1-32198f9ab570" />
+
+Open the settings, select the new Profile Downloaded button, and the following screen will appear. Click Install.
+
+<img width="1400" height="823" alt="intune25" src="https://github.com/user-attachments/assets/ffc60e6e-3845-47f1-950f-e316c9f1e3bf" />
+
+This will install a certificate on your phone which tells it that the Microsoft InTune tenant is trustworthy, and validates the identity of the tenant in future communications.
+
+<img width="459" height="527" alt="intune26" src="https://github.com/user-attachments/assets/dc876625-a087-4819-8364-725a75bd4b55" />
+
+This certificate is not automatically created. It must be created via a similar process to the creation of a managed Google Play Account, where you consent to Microsoft sharing data with Apple. It also requires an Apple ID, similar to how you needed to create a Google Account to authorize Android device enrollment. It's not like comparing apples to oranges, I promise.
+
+<img width="1225" height="788" alt="intune28" src="https://github.com/user-attachments/assets/370fa69f-8972-4d04-aef0-43fc5790baea" />
+
+Once these steps are completed, the iOS device should be able to access work resources through the Company Portal.
+
+<img width="1400" height="827" alt="intune27" src="https://github.com/user-attachments/assets/12272885-a552-4a80-afd4-e20b0a4dae6d" />
+
+## Managing Enrolled Devices (Microsoft Defender for Endpoints & Runtime Permissions)
+
+Ok, great, so we've now enrolled various types of devices. You may be asking what the point of that is. Well, it gives admins a level of control over devices. For example, being able to restrict screenshot permissions on work apps, or enforce firewall rules. InTune is not just great for security, but also data loss prevention.
+
+Let's look at how to configure Microsoft Defender for Endpoints in the InTune portal. Select Endpoint Security on the sidebar.
+
+<img width="1224" height="789" alt="intune29" src="https://github.com/user-attachments/assets/1003b566-2200-4bc8-8017-9c25d77e2a1e" />
+
+As you can see, there are many capabilities here. Firewalls, disk encryption, EDR for monitoring and alerting, antivirus and more. But let's not get ahead of ourselves. We still have to set up Microsoft Defender. Go back to the Microsoft 365 admin portal and click on Security in the sidebar.
+
+<img width="1223" height="788" alt="intune30" src="https://github.com/user-attachments/assets/93395127-c6e9-4e64-bf53-2ddfce2a0831" />
 
 
-## Managing Enrolled Devices (Runtime Permissions & Microsoft Defender for Endpoints)
+
+<img width="1224" height="789" alt="intune33" src="https://github.com/user-attachments/assets/fb72b5e6-081a-4ffa-bf53-6c5bef512f6c" />
+
+
+
+<img width="1225" height="788" alt="intune34" src="https://github.com/user-attachments/assets/0ab1d452-fd4d-45e2-814f-6f3acebaa194" />
+
+
+
+<img width="1223" height="790" alt="intune35" src="https://github.com/user-attachments/assets/8db921ca-094e-4ac4-8b18-ec0ab08efae7" />
+
+
+
+<img width="1223" height="788" alt="intune36" src="https://github.com/user-attachments/assets/384e2fe2-9b4d-43f8-a9d5-435f910b7cd8" />
+
+
+
+<img width="1223" height="790" alt="intune38" src="https://github.com/user-attachments/assets/75af8dbe-e191-455c-9401-b06d1b75ee8e" />
+
+
+
+<img width="1224" height="790" alt="intune39" src="https://github.com/user-attachments/assets/f0ecaec2-eed2-44de-9820-b71e671b9b42" />
+
+Click done, and you will see a dashboard with security information. This is a SIEM solution built into Microsoft 365. Really cool.
+
+<img width="1225" height="788" alt="intune31" src="https://github.com/user-attachments/assets/295fd920-19f1-499c-a1ef-d80c93c67c46" />
 
 ## EntraID Permissions & Settings
 
